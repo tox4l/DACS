@@ -1,0 +1,476 @@
+06-Basic Cryptography
+DACS 2201 / 06-BASIC CRYPTOGRAPHY
+1
+Learning Objectives
+•
+Define cryptography.
+•
+Explain different cryptographic algorithms.
+•
+Describe hash, symmetric, and asymmetric cryptographic 
+algorithms.
+•
+List the various ways in which cryptography is used.
+DACS 2201 / 06-BASIC CRYPTOGRAPHY
+2
+Cryptography
+•
+Cryptography means scrambling data so it cannot be read or 
+understood.
+•
+Cryptography transforms information into unintelligible (secure) 
+form so unauthorized persons cannot access it.
+•
+Steganography means hiding the existence of data.
+•
+Old Greeks wrote the message in ink on wooden tablets and 
+then covered them with wax (the normal medium for written 
+messages) with an innocuous message written on the wax.
+•
+Nowadays, an image, audio, or video file can contain hidden 
+messages embedded in the file.
+•
+Achieved by hiding data in unused portions of the file. For 
+example, data can be hidden in the file header fields between 
+sections of the metadata.
+•
+Metadata is data used to describe the content or structure 
+of the actual data.
+DACS 2201 / 06-BASIC CRYPTOGRAPHY
+3
+Steganography
+DACS 2201 / 06-BASIC CRYPTOGRAPHY
+4
+Terminology
+•
+Encryption is the process of changing original text into a secret message using cryptography.
+•
+Decryption is the opposite; changing the secret message back to its original form.
+•
+Plaintext is unencrypted data to be encrypted or is the output of decryption.
+•
+Ciphertext is the scrambled and unreadable output of encryption.
+•
+Cleartext is data stored or transmitted without encryption.
+•
+Cipher is a cryptographic algorithm that takes plaintext data as input and transforms it into 
+ciphertext.
+•
+It consists of procedures based on a mathematical formula used to encrypt and decrypt the 
+data.
+DACS 2201 / 06-BASIC CRYPTOGRAPHY
+5
+Kerckhoff’s Principle
+•
+Crypto algorithms can be keyed or keyless.
+•
+A key is a value used by the algorithm to produce ciphertext.
+•
+If a key is used to encrypt, the reverse process also uses a 
+key to decrypt the message.
+•
+Kerckhoff’s principle states that only the key and not the 
+algorithm should be secret.
+•
+If a crypto system uses a secret algorithm and it leaks, 
+the entire crypto system fails.
+•
+Crypto algorithms nowadays are public and well known.
+•
+Cryptography works by combining two techniques:
+•
+Substitution: substitute one letter with another.
+•
+Transposition: re-arrange the order of letters in the 
+message.
+DACS 2201 / 06-BASIC CRYPTOGRAPHY
+6
+Caesar Cipher
+•
+Caesar Cipher is one of the oldest known keyed substitution 
+algorithms.
+•
+Attributed to Julius Caesar who used it to protect messages of 
+military significance.
+•
+Caesar used a key of 3 as the number of positions to shift the 
+alphabet. 
+Example: The following message is encrypted with a key of 3.
+I HAVE NO SECRETS
+L KDYH QR VHFUHWV
+•
+ROT-13 Cipher is a Caesar cipher with the key set to 13. 
+Example:
+THE QUICK BROWN FOX JUMPS OVER A LAZY DOG
+GUR DHVPX OEBJA SBK WHZCF BIRE N YNML QBT
+DACS 2201 / 06-BASIC CRYPTOGRAPHY
+7
+Pigpen Cipher
+•
+Pigpen Cipher is a keyless substitution cipher that was used 
+by the Freemasons.
+•
+Letters are substituted by the symbol enclosing them in the 
+figure.
+Example:
+I GOT THE SECRET MESSAGE
+DACS 2201 / 06-BASIC CRYPTOGRAPHY
+8
+Vigenère Cipher
+•
+Vigenère Cipher generalizes the Caesar cipher by 
+using a password as a key instead of a number. 
+•
+The horizontal axis is the plain text letters. 
+•
+The vertical axis is the key (password) letters.
+•
+Note: repeat the key text, if the message is 
+longer than the key.
+•
+Substitute each plaintext letter with the letter at the 
+intersection of the corresponding plain text 
+(horizontal axis) and key text (vertical axis) letters.
+Example: using the key BUCK:
+HELLO
+IYNVP
+•
+Reverse this process to decrypt a cipher text.
+DACS 2201 / 06-BASIC CRYPTOGRAPHY
+9
+Rail Fence Cipher 1
+•
+Rail Fence Cipher (also called the Zig-Zag Cipher) is a simple transposition algorithm that places each 
+successive letter vertically into key lines following a zig-zag pattern. 
+•
+The encrypted message is each line read across. 
+•
+The decrypted message is each row read along the diagonals after the message is zig-zagged into a 
+grid of key rows.
+Example: The following message is encrypted with a key of 3.
+THE-QUICK-BROWN-FOX-JUMPS-OVER-A-LAZY-DOG
+T   Q   K   O   F   J   S   E   -
+Y   G
+H - U C – R W – O – U P – V R A L Z - O
+E   I   B   N   X   M   O   -
+A   D
+Thus, the cipher text is:
+TQKOFJSE-YGH-UC-RW-O-UP-VRALZ-OEIBNXMO-AD
+DACS 2201 / 06-BASIC CRYPTOGRAPHY
+10
+Rail Fence Cipher 2
+•
+To decrypt, first make a grid of key lines and mark the zig-zag pattern with a place holder character.
+•
+The number of place holders must be equal to the letters in the ciphertext.
+TQKOFJSE-YGH-UC-RW-O-UP-VRALZ-OEIBNXMO-AD
+.   .   .   .   .   .   .   .   .   .   .
+. . . . . . . . . . . . . . . . . . . .
+.   .   .   .   .   .   .   .   .   .
+•
+Starting with the first row, replace each place holder character with the cipher text:
+T   Q   K   O   F   J   S   E   -
+Y   G
+H - U C – R W – O – U P – V R A L Z - O
+E   I   B   N   X   M   O   -
+A   D
+•
+Finally, read the message vertically following the diagonal lines:
+THE-QUICK-BROWN-FOX-JUMPS-OVER-A-LAZY-DOG
+DACS 2201 / 06-BASIC CRYPTOGRAPHY
+11
+Question
+•
+Which cryptographic algorithm uses transposition?
+•
+Caesar cipher.
+•
+Rail Fence cipher.
+•
+Pigpen cipher.
+•
+Vigenere cipher.
+•
+Kerckhoff cipher.
+DACS 2201 / 06-BASIC CRYPTOGRAPHY
+12
+Modern Cryptography
+•
+Modern cryptographic algorithms are based on known mathematical proofs and use computers to 
+perform the computation faster.
+•
+A fundamental difference in modern cryptographic algorithms is the amount of data processed at a 
+time:
+•
+Stream Ciphers: take one character at a time and replace it with another.
+•
+Block Ciphers: manipulate an entire block of plaintext at one time (e.g., 8 or 16 bytes).
+•
+Sponge Functions: take as input a string of any length and return a string of any requested 
+variable length.
+•
+However, we distinguish three broad categories of cryptographic algorithms:
+•
+Hash Algorithms.
+•
+Symmetric Cryptographic Algorithms.
+•
+Asymmetric Cryptographic Algorithms.
+DACS 2201 / 06-BASIC CRYPTOGRAPHY
+13
+Hash Algorithms
+•
+Hash algorithms take a set of data (a string or even a file) as input and return a string as output.
+•
+The input is called the message and the output is called the hash or message digest.
+•
+A hashing algorithm is considered secure if it has the following characteristics:
+•
+Fixed size output: short and long data sets have the same size hash. The digest of one letter or 
+an entire essay will have the same length (although the digest itself is different).
+•
+Collision resistant: it produces unique output for each different input (Security & security have 
+different digests).
+•
+Since the output is unique, hash algorithms are said to produce a digital fingerprint of the 
+data set.
+•
+This fingerprint can be used for comparison purposes (e.g., file integrity).
+•
+Original: data set cannot be created to have a predefined hash.
+•
+One-way encryption: provides security since the digest cannot be reversed to reveal the original 
+set of data.
+DACS 2201 / 06-BASIC CRYPTOGRAPHY
+14
+Common Hash Functions
+•
+Message Digest (MD):
+•
+One of the earliest family of hash algorithms.
+•
+The most well-known is MD5, but no longer considered suitable to use due to some weaknesses.
+•
+Secure Hash Algorithm (SHA):
+•
+SHA-1 is no longer recommended to use.
+•
+SHA-2 is better and currently considered to be a secure hash (SHA-256, SHA-384, and SHA-512).
+•
+SHA-3 was announced as a new standard in 2015. It may be suitable for low-power devices 
+(sensors and IoT devices) where energy and time put limitations on crypto algorithms.
+•
+Race Integrity Primitives Evaluation Message Digest (RIPEMD):
+•
+The primary design feature is two different and independent parallel chains of computation, the 
+results are combined at end of process.
+•
+Several versions (RIPEMD-128, RIPEMD-256, and RIPEMD-320)
+DACS 2201 / 06-BASIC CRYPTOGRAPHY
+15
+Symmetric Algorithms
+•
+Symmetric Cryptographic Algorithms use the same key to 
+encrypt and decrypt a document (e.g., Caesar cipher).
+•
+Also called private key cryptography (the key is kept 
+private between sender and receiver).
+•
+Common algorithms include:
+•
+Data Encryption Standard (DES): gained wide popularity 
+but no longer considered suitable.
+•
+Triple Data Encryption Standard (3DES): improved DES 
+by performing three iterations, but no longer suitable.
+•
+Rivest Cipher (RC): a family of six stream ciphers with 
+RC4 the most common but no longer suitable.
+•
+Advanced Encryption Standard (AES): performs three 
+steps on every block of 128 bits with no known attacks.
+•
+Blowfish: a block cipher with no known attacks.
+DACS 2201 / 06-BASIC CRYPTOGRAPHY
+16
+Asymmetric Algorithms 1
+•
+The primary problem in symmetric algorithms is how to distribute the single key among multiple 
+users, while maintaining it secure.
+•
+Users are often scattered geographically; they cannot meet to exchange the key.
+•
+Sending the key using any media creates a security risk.
+•
+Asymmetric Algorithms (also known as Public Key Cryptography) solve this problem:
+•
+They use two keys that come in pairs; a key pair consists of one public and one private key.
+•
+The two keys are mathematically related and created as a pair; they can’t be just random letters 
+and numbers like the symmetric ciphers.
+•
+Public key is available to everyone and freely distributed.
+•
+Private key is known only to its owner.
+•
+If a message is encrypted using one key, it can only be decrypted using the related other key. 
+This works in both directions (encrypt using public/decrypt using private, and vice versa).
+DACS 2201 / 06-BASIC CRYPTOGRAPHY
+17
+Asymmetric Algorithms 2
+DACS 2201 / 06-BASIC CRYPTOGRAPHY
+18
+•
+When Bob wants to send a secure message to Alice, he uses Alice’s public key to encrypt the 
+message. Alice then uses her private key to decrypt it.
+Common Asymmetric algorithms 1
+DACS 2201 / 06-BASIC CRYPTOGRAPHY
+19
+•
+Rivest, Shamir and Adleman (RSA) algorithm is one of the 
+oldest asymmetric algorithms.
+•
+It uses the mathematical characteristics of prime 
+numbers to generate the public/private key pair.
+•
+No published methods to defeat the system if a key of 
+large enough numbers is used.
+•
+Elliptic Curve Cryptography (ECC) relies on the mathematical 
+characteristics of elliptic curves (like the one in the figure).
+•
+It uses smaller key sizes than RSA. resulting in faster 
+computation and lower power consumption.
+•
+Used in most modern OSs, web browsers and mobile 
+devices.
+•
+Digital Signature Algorithm (DSA) creates a digital signature 
+that can be used to electronically verify the sender (details 
+will be discussed later).
+Common Asymmetric algorithms 2
+DACS 2201 / 06-BASIC CRYPTOGRAPHY
+20
+•
+Key Exchange Algorithms provide a solution to the problem of key exchange over 
+an insecure medium.
+•
+They enable two parties to agree on a common secret key that can be used 
+for encrypting and decrypting using symmetric cryptography.
+•
+Diffie-Hellman (DH) is a key exchange method that requires Alice and Bob to 
+each agree upon a large prime number and related integer. 
+•
+Those two numbers can be made public, yet Alice and Bob, through 
+mathematical computations, can separately create the same secret 
+key. The figure illustrates the concept using paints instead of numbers.
+•
+Diffie-Hellman Ephemeral (DHE) uses temporary keys that can be used 
+once, then discarded.
+•
+Elliptic Curve Diffie–Hellman (ECDH) uses elliptic curve cryptography instead 
+of prime numbers.
+•
+Perfect Forward Secrecy generates random public keys that are different for 
+each session. 
+•
+If the secret generated key is compromised, only one message is 
+revealed.
+Question
+DACS 2201 / 06-BASIC CRYPTOGRAPHY
+21
+•
+Ali wants to encrypt a message and send it to Sameera using an asymmetric cryptographic algorithm. 
+Which of the following options is the best to guarantee that the message is kept secret in transit and 
+only Sameera can read the message.
+•
+Ali must use his private key to encrypt, Sameera can use Ali's public key to decrypt.
+•
+Ali must use his public key to encrypt, Sameera can use her private key to decrypt.
+•
+Ali must use Sameera's public key to encrypt, Sameera must use her private key to decrypt.
+•
+Ali must use Sameera's private key to encrypt, Sameera must use her public key to decrypt.
+•
+Ali can use Sameera's public key to encrypt, Sameera must use her public key to decrypt.
+Symmetric vs. Asymmetric
+DACS 2201 / 06-BASIC CRYPTOGRAPHY
+22
+Property
+Symmetric
+Asymmetric
+Encrypt/Decrypt Keys
+Uses the same key to encrypt and
+decrypt
+Uses a public/private key pair. A message
+encrypted with one is decrypted with the other
+Key length
+Small (~100 bits)
+Large (~2,000 bits)
+Speed
+Fast
+Slow
+Number of keys
+Large.
+Each
+communicating
+pair
+must share a secret key. A system
+with
+n
+people
+communicating
+requires
+𝑛(𝑛−1)
+2
+secret keys.
+Small. Only need a pair of keys per person, a
+public key with matching private key. A system
+with n people only requires 2n key pairs.
+Disadvantage
+Exchange of the private key
+Resource intensive
+Confidentiality
+
+
+Digital Signing
+X
+
+Algorithms
+RC4, AES, 3DES, Blowfish
+Diffie-Hellman, RSA, El Gamal, Elliptic Curve
+Used in …
+Bank ATM, Backup/Restore
+Digital signing, SSL, SSH
+•
+In practice, to protect data in transit, public (asymmetric) algorithms are used first to exchange a generated 
+symmetric key, which can then be used with private (symmetric) algorithms to continue the session.
+Using Cryptography in Security 
+•
+Cryptography can provide several basic data protections:
+•
+Confidentiality ensures only authorized parties can view the data.
+•
+Integrity ensures information is correct and unaltered (if data cannot be read, it cannot be 
+modified in a meaningful way).
+•
+Authentication ensures sender can be verified (e.g., digital signatures that are discussed later).
+•
+Nonrepudiation (the inability to deny) proves that a user performed an action.
+•
+Obfuscation by making something obscure or unclear/unknown to others. Here, obscurity of the 
+key protects the encrypted data.
+•
+Cryptography can be used to protect data in all states (in transit, in use, and at rest).
+•
+Cryptography can be used to protect data in use and at rest through:
+•
+Software that encrypts files or full HDD such as VeraCrypt, Windows BitLocker, Apple’s FileVault.
+•
+Hardware such as Self-Encrypting Drives (SED) or Hardware Security Modules (HSM).
+DACS 2201 / 06-BASIC CRYPTOGRAPHY
+23
+The End
+DACS 2201 / 06-BASIC CRYPTOGRAPHY
+24
+End of Slide Set

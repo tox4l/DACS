@@ -1,0 +1,996 @@
+I CYBERSECURITY
+COMPLETE EXAM REFERENCE
+Final Exam (64 MCQ + 4 Written) · Study Guide (52 MCQ + 2 Essays)
+All Questions Combined · Duplicates Removed · Answers & Explanations Included
+64
+52
+6
+116+
+Final Exam MCQ
+Study Guide MCQ
+Written/Essay Q
+Total Questions
+I Green Bold = Correct Answer
+I Explanation box = Why it's correct
+PART 1 — FINAL EXAM: 64 Multiple Choice Questions
+Q1.
+Which component of the CIA triad ensures that information is accurate and unaltered?
+A. Confidentiality
+I B. Integrity
+C. Availability
+D. Authentication
+Q2.
+An organization's trade-off between high security and user convenience illustrates the balance between
+security and ____.
+A. Risk
+I B. Convenience/Usability
+C. Cost
+D. Performance
+Q3.
+Data being transmitted across a network cable is categorized as:
+A. Data at rest
+B. Data in use
+I C. Data in transit
+D. Data archived
+Q4.
+A hacker motivated by political beliefs to deface a government website is best classified as a:
+A. Script kiddie
+I B. Hacktivist
+C. Insider
+D. State actor
+Q5.
+The pathway an attacker uses to enter a system is known as a(n):
+A. Exploit
+I B. Attack vector
+C. Vulnerability
+D. Payload
+Q6.
+Which term is defined as the probability that a threat will exploit a vulnerability?
+A. Impact
+B. Exploit
+I C. Risk
+D. Asset
+Q7.
+Software that scans for weaknesses without exploiting them is conducting a(n):
+A. Credentialed scan
+I B. Nonintrusive vulnerability scan
+C. Penetration test
+D. Active reconnaissance
+Q8.
+During a penetration test, the rule set that defines scope, timing, and communication is called:
+A. Engagement letter
+I B. Rules of engagement
+C. Service-level agreement
+D. Acceptable use policy
+Q9.
+Malware that encrypts data and demands payment for a key is:
+A. Spyware
+I B. Ransomware
+C. Rootkit
+D. Adware
+Q10.
+A fileless virus primarily resides and executes in:
+A. BIOS firmware
+I B. RAM
+C. Boot sector
+D. Cloud storage
+Q11.
+Which cipher substitutes each letter with the letter three positions down the alphabet?
+A. Vigenère cipher
+I B. Caesar cipher
+C. Rail Fence cipher
+D. Pigpen cipher
+Q12.
+Kerckhoff's principle states that secrecy of a cryptosystem should rely on:
+A. Algorithm secrecy
+I B. Key secrecy
+C. Obscurity of hardware
+D. Hash functions
+Q13.
+A hashing algorithm must resist which of the following to be considered secure?
+I A. Collisions
+B. Symmetry
+C. Key reuse
+D. Transposition
+Q14.
+AES is classified as a(n):
+A. Hash algorithm
+B. Asymmetric cipher
+I C. Symmetric block cipher
+D. Steganography tool
+Q15.
+Diffie-Hellman is used primarily for:
+A. File encryption
+I B. Key exchange
+C. Digital signatures
+D. Message hashing
+Q16.
+An example of social engineering that tricks victims into providing credentials through email is:
+I A. Spear phishing
+B. Smishing
+C. Vishing
+D. Dumpster diving
+Q17.
+Which vulnerability occurs when a program stores data outside the bounds of allocated memory?
+I A. Buffer overflow
+B. Memory leak
+C. Integer overflow
+D. Race condition
+Q18.
+BitLocker and FileVault are examples of:
+A. Network encryption protocols
+I B. Full-disk encryption solutions
+C. Tokenization services
+D. Cloud firewalls
+Q19.
+The primary goal of defense-in-depth is to:
+A. Eliminate all vulnerabilities
+I B. Provide multiple overlapping security controls
+C. Increase performance
+D. Document compliance
+Q20.
+When an attacker tailgates into a secure building, they are exploiting a weakness in:
+A. Logical controls
+B. Administrative controls
+I C. Physical controls
+D. Encryption controls
+Q21.
+Injecting JavaScript into a vulnerable web page that is then executed by other users is:
+A. SQL injection
+I B. Cross-site scripting (XSS)
+C. CSRF
+D. Command injection
+Q22.
+Which cookie-based attack forces a user's browser to execute unwanted actions on a site where they're
+authenticated?
+A. XSS
+I B. CSRF
+C. Session fixation
+D. SQL injection
+Q23.
+Failing to free dynamically allocated memory can lead to a ____ that depletes system resources.
+A. Buffer overflow
+I B. Memory leak
+C. DLL hijack
+D. Logic bomb
+Q24.
+An EDR platform differs from legacy antivirus in that it:
+A. Runs only signature scans
+I B. Aggregates endpoint telemetry for behavioral analytics
+C. Blocks only file-based malware
+D. Requires no agents
+Q25.
+Mobile device jailbreak/rooting primarily enables:
+A. OTA updates
+I B. Sideloading unapproved apps
+C. MDM enrollment
+D. Full-disk encryption
+Q26.
+Which mobile connectivity method enables a phone to share its Internet connection with a laptop over Wi-Fi?
+A. NFC
+I B. Hotspot/tethering
+C. Bluetooth LE advertisements
+D. USB OTG
+Q27.
+IoT devices are commonly insecure because they:
+A. Operate on isolated networks
+B. Cannot run Linux
+I C. Ship with default credentials and limited patching ability
+D. Use WPA3 by default
+Q28.
+SCADA systems are typically found in:
+A. E-commerce websites
+I B. Industrial control networks
+C. Social media apps
+D. Mobile banking
+Q29.
+A Business Impact Analysis (BIA) is used to:
+A. Assign VLANs
+I B. Identify critical processes and impact of downtime
+C. Configure firewalls
+D. Encrypt backups
+Q30.
+Server clustering that keeps a standby server idle until failover is called:
+A. Symmetric clustering
+I B. Asymmetric clustering
+C. Round-robin clustering
+D. Grid computing
+Q31.
+Which network layer attack maps IP addresses to attacker MAC addresses to intercept traffic?
+A. MAC flooding
+I B. ARP poisoning
+C. DNS hijacking
+D. Smurf
+Q32.
+Overflowing a switch CAM table with bogus MACs to force broadcast is:
+I A. MAC flooding
+B. ARP spoofing
+C. IP spoofing
+D. VLAN hopping
+Q33.
+DNSSEC was designed primarily to defend against:
+A. DDoS
+I B. DNS spoofing/poisoning
+C. MITM over TLS
+D. Email spam
+Q34.
+Video surveillance cameras fall under which physical security category?
+A. External perimeter sensors
+I B. Internal physical controls
+C. Logical controls
+D. Administrative controls
+Q35.
+Stateful firewalls track ____ to make allow/deny decisions.
+A. Usernames
+I B. Connection/session state
+C. MAC addresses only
+D. Application hashes
+Q36.
+A next-generation firewall (NGFW) typically adds which capability beyond traditional packet filtering?
+I A. Deep packet inspection and application awareness
+B. DHCP services
+C. Power redundancy
+D. GPS tracking
+Q37.
+A reverse proxy is generally positioned to:
+A. Cache outbound traffic from clients
+I B. Route inbound requests to internal servers securely
+C. Perform ARP resolution
+D. Provide DHCP addresses
+Q38.
+A sinkhole is deployed mainly to:
+A. Attract attackers for research
+I B. Redirect malicious traffic away from production systems
+C. Segment VLANs
+D. Generate encryption keys
+Q39.
+Anomaly-based IDS first establishes a baseline of:
+A. Known signatures
+I B. Normal behavior
+C. Hash values
+D. ACL entries
+Q40.
+A passive NIDS differs from an inline NIPS because it:
+A. Can drop malicious packets
+I B. Simply monitors traffic without blocking
+C. Performs DHCP
+D. Encrypts packets
+Q41.
+An ACL on a router that denies source IP 10.0.0.0/8 from the Internet is an example of:
+A. Filesystem ACL
+I B. Network ACL
+C. Capability list
+D. Tokenization
+Q42.
+A VPN split-tunnel configuration sends:
+A. All traffic through the VPN
+I B. Only selected (corporate) traffic through the VPN
+C. No encrypted traffic
+D. Only VoIP
+Q43.
+Tokenization protects data by:
+A. Encrypting it with AES
+I B. Replacing sensitive fields with random tokens stored in a vault
+C. Hashing it with SHA-256
+D. Compressing it
+Q44.
+An evil twin attack involves:
+A. Setting up an AP with strong WPA3
+I B. Mimicking a legitimate SSID to trick users
+C. Flooding RF spectrum
+D. Poisoning ARP tables
+Q45.
+RF jamming aims to create a wireless ____ attack.
+A. Eavesdropping
+I B. Denial of service
+C. Privilege escalation
+D. SQL injection
+Q46.
+WPA3 introduces SAE to strengthen which part of Wi-Fi security?
+A. Physical layer modulation
+I B. Handshake authentication
+C. Radio power limits
+D. SSID broadcast
+Q47.
+A heat map in a site survey shows:
+A. Firmware versions
+I B. Signal strength distribution
+C. IP addresses
+D. DNS zones
+Q48.
+The first phase of incident response per NIST guidance is:
+A. Containment
+I B. Preparation
+C. Eradication
+D. Recovery
+Q49.
+Eradication in incident response focuses on:
+A. Deleting backups
+I B. Removing root cause malware/vulnerabilities
+C. Rebuilding public trust
+D. Taking lessons learned
+Q50.
+A cold recovery site provides:
+A. Fully operational mirrored systems
+I B. Only space and power—equipment must be installed
+C. Real-time replication
+D. Instant cutover
+Q51.
+Principle of least privilege is enforced to reduce:
+A. Password length
+I B. Potential damage from compromised accounts
+C. Encryption overhead
+D. Patch frequency
+Q52.
+Job rotation helps prevent fraud by:
+A. Mandating absence to uncover wrongdoing
+B. Requiring multifactor authentication
+C. Limiting user privileges
+I D. Distributing critical tasks among multiple employees
+Q53.
+An Acceptable Use Policy usually prohibits:
+A. Changing expired passwords
+I B. Using corporate network for illegal downloads
+C. Encrypting sensitive data
+D. Reporting incidents
+Q54.
+A VLAN hard edge in wired networks is blurred in WLANs because:
+I A. Wireless signals extend beyond physical walls
+B. WLANs use different IP ranges
+C. Switches do not support VLANs
+D. Firewalls block SSIDs
+Q55.
+Captive portal APs typically:
+A. Require VPN for access
+I B. Display a login page for guests before granting Internet
+C. Use WEP encryption
+D. Disable SSID broadcast
+Q56.
+Thin APs depend on:
+A. Local configuration
+I B. A centralized wireless controller or switch
+C. 802.11b only
+D. Battery power
+Q57.
+Which option is a countermeasure to prevent MAC spoofing attacks on switches?
+I A. Port security limiting MAC addresses per port
+B. Using HTTP proxies
+C. DNS blacklists
+D. Increasing RF power
+Q58.
+A distributed botnet of compromised IoT devices is often leveraged to launch:
+A. SQL injections
+I B. DDoS attacks
+C. ARP poisoning
+D. RF jamming only
+Q59.
+Worms differ from viruses in that worms:
+A. Require user activation via files
+I B. Self-replicate across networks autonomously
+C. Hide as legitimate apps
+D. Encrypt data for ransom
+Q60.
+A logic bomb inside code remains dormant until:
+I A. A specific trigger or condition is met
+B. The system boots
+C. Antivirus scans begin
+D. The BIOS updates
+Q61.
+A keylogger primarily aims to:
+A. Encrypt data on disk
+I B. Capture user keystrokes for credentials
+C. Overload switch CAM tables
+D. Jam RF frequencies
+Q62.
+A rootkit's main capability is to:
+A. Consume CPU resources
+I B. Hide itself and other malware by manipulating the OS
+C. Send spam
+D. Replace SSL certificates
+Q63.
+Tamper Protection in Windows 10 security helps:
+I A. Prevent changes to Windows security settings by malware
+B. Disable Wi-Fi scanning
+C. Block port 80 traffic
+D. Encrypt BIOS
+Q64.
+Secure Boot protects against:
+A. Phishing attacks
+I B. Unauthenticated bootloaders being executed
+C. SQL injection
+D. Buffer overflows in browsers
+PART 1 (CONT.) — FINAL EXAM: Written Response Questions
+Q65. Explain the three states of data (at rest, in transit, in use) and provide an example security control
+for each.
+•
+Data at rest — stored data on disk/database. Control: Full-disk encryption (e.g., BitLocker/AES).
+•
+Data in transit — data moving across a network. Control: TLS/HTTPS or VPN encryption.
+•
+Data in use — data actively being processed in RAM. Control: Secure enclaves/memory encryption (e.g.,
+Intel SGX).
+Q66. Describe the difference between symmetric and asymmetric encryption, including one advantage
+of each.
+•
+Symmetric encryption uses a single shared key for both encryption and decryption (e.g., AES). Advantage:
+Fast and efficient for large data volumes.
+•
+Asymmetric encryption uses a key pair — a public key to encrypt and a private key to decrypt (e.g., RSA).
+Advantage: Enables secure key exchange and digital signatures without sharing a secret key.
+Q67. Outline the six phases of the incident response lifecycle and provide one key task performed in
+each phase.
+•
+1. Preparation — Develop and maintain the IRP, train staff, set up tools.
+•
+2. Identification — Detect and confirm that an incident has occurred.
+•
+3. Containment — Isolate affected systems to prevent further spread.
+•
+4. Eradication — Remove malware, close vulnerabilities, patch systems.
+•
+5. Recovery — Restore systems to normal operation and verify integrity.
+•
+6. Lessons Learned — Review the incident, document findings, improve defenses.
+Q68. Recommend three best practices to secure a small business Wi-Fi network and explain how each
+mitigates risk.
+•
+1. Use WPA3 encryption — Replaces WEP/WPA2 weaknesses; SAE handshake prevents offline dictionary
+attacks.
+•
+2. Separate guest and corporate networks (VLANs/SSIDs) — Prevents guests from accessing internal
+resources if their devices are compromised.
+•
+3. Change default AP credentials and disable remote management — Eliminates easy attacker access via
+factory-default usernames/passwords.
+PART 2 — STUDY GUIDE: 52 Scenario-Based Questions
+Chapter 7 — Application & Endpoint Security
+Q1.
+A student crafted a link embedded in an assignment. When clicked by the logged-in instructor, it opens
+PeopleSoft, changes all grades to 100, and saves. What type of attack is this?
+I A. Cross site request forgery (CSRF)
+B. Man in the browser (MITB) attack
+C. SSL stripping attack
+D. Social engineering / phishing
+E. SQL injection attack
+Why: CSRF exploits the trust a web application has in the authenticated user's browser. The malicious link performs
+actions on behalf of the logged-in instructor without their knowledge.
+Q2.
+A threat actor establishes an HTTPS connection with a web server while having an unsecure HTTP connection
+with a user. Which best describes this attack?
+A. SQL injection
+B. Man in the browser (MITB)
+C. Honeypot
+I D. SSL Stripping
+E. Cross site scripting (XSS)
+Why: SSL Stripping downgrades the victim's HTTPS connection to HTTP while the attacker maintains an HTTPS
+connection with the real server — acting as a man-in-the-middle.
+Q3.
+Which of the following is an example of launch malware?
+A. An Evil Twin
+B. A Honeypot
+C. A DNS Sinkhole
+D. A Captive Portal AP
+I E. A Bot
+Why: A Bot is malware that allows remote attackers to control the infected device. Evil Twin, Honeypot, DNS Sinkhole
+and Captive Portal AP are network/deception tools, not malware.
+Q4.
+What is the best description of a type of malicious software that is a standalone program which propagates from
+one computer to another on the network?
+A. Fileless virus
+I B. Worm
+C. Botnet
+D. Honeynet
+E. Trojan
+Why: A Worm is self-replicating malware that spreads across networks without needing a host file or user interaction,
+unlike a virus which requires a host.
+Q5.
+A web administrator finds garbage traffic from specific IPs causing the server to slow down. What would you
+recommend?
+A. RAID
+B. DNS sinkhole
+C. Anti malware
+I D. Web Application Firewall (WAF)
+E. RADIUS server
+Why: A WAF can filter, monitor, and block HTTP/HTTPS traffic to and from a web application, including blocking specific
+IPs generating garbage/malicious traffic.
+Chapter 8 — Mobile Devices & Embedded Systems
+Q6.
+Which of the following can be used on smartphone devices to separate personal files from business files?
+A. Separation of duties
+B. Separation of concerns
+C. Data tokenization
+D. Full disk encryption
+I E. Containerization
+Why: Containerization creates isolated 'containers' on a mobile device, separating business data from personal data so
+each remains independent and secure.
+Q7.
+What does the Corporate Owned Personally Enabled (COPE) deployment model mean?
+I A. The company owns the device; employee can use it for both personal and business activities
+B. The employee owns the device; used only for personal activities
+C. The company owns the device; containerization must be enabled by the employee
+D. The company owns the device; used only for business
+E. The company owns the device; used only for personal activities
+Why: COPE = Corporate Owned Personally Enabled. The company purchases the device but allows personal use
+alongside corporate use.
+Q8.
+An organization uses COPE. Which technology is most helpful to remotely monitor changes to device settings,
+erase data, and block/quarantine devices?
+A. Remote wiping
+B. QR code
+I C. Mobile device management (MDM)
+D. Containerization
+E. Geofencing
+Why: MDM is a comprehensive solution that lets IT admins monitor, manage, and secure employee mobile devices —
+including remote wipe, policy enforcement, and quarantine.
+Chapter 9 — Network Attacks & Physical Security
+Q9.
+What is it called when someone uses a tool to eavesdrop on network traffic without affecting the flow of packets
+or modifying them?
+A. Network Scanning
+B. Active MITM
+C. MITB
+I D. Passive MITM
+E. MAC Flooding
+Why: Passive MITM (also called sniffing/eavesdropping) involves silently listening to network traffic without altering any
+packets — making it harder to detect.
+Q10.
+Which of the following is altered in an ARP poisoning attack?
+A. The ARP table on the attacker's computer
+I B. The ARP table on the victim's computer
+C. The MAC address of the NIC on the attacker's computer
+D. The hosts file on the victim's computer
+E. The records on the DNS server
+Why: In ARP poisoning, the attacker sends fake ARP replies to the victim, corrupting the victim's ARP cache to map the
+attacker's MAC to a legitimate IP address.
+Q11.
+What is a small room with two doors that separates the data center from unsecure public areas?
+A. A network segment
+B. A redundant cold site
+C. A De-Militarized Zone (DMZ)
+I D. A mantrap
+E. Equipment-free area
+Why: A mantrap is a physical security mechanism — a small room with two interlocked doors so only one can open at a
+time, preventing unauthorized tailgating.
+Q12.
+Which type of attacks results in legitimate users becoming unable to access system resources?
+A. Cross Site Scripting (XSS)
+B. MAC flooding
+I C. DDoS (Distributed Denial of Service)
+D. Cross Site Request Forgery (CSRF)
+E. Session Replay
+Why: DDoS attacks flood a system with traffic from multiple sources, exhausting its resources so that legitimate users
+cannot access services.
+Q13.
+Which of the following can be used as a physical access control?
+A. A clean desk policy preventing files on the desktop
+B. Multi-factor authentication (MFA)
+C. A set of rules on a firewall
+I D. Electronic RFID door locks
+E. File permissions defining who can read/modify
+Why: Electronic RFID door locks are a physical security control — they restrict physical access to a location. The other
+options are logical/software-based.
+Q14.
+Several attempts have been made to pick the door lock of a secure facility. Which is an active security defense?
+A. Surrounding the property with fencing and gates
+B. Setting motion-sensing lights
+C. Installing a camera facing the door
+D. Replacing the traditional lock with an electronic lock
+I E. Hiring security personnel
+Why: Hiring security personnel is an active (human) defense. Fencing, lights, and cameras are passive deterrents.
+Security guards can actively respond to threats.
+Q15.
+A spy hides image file binary code inside the compiled code of an application to send secret data. This is an
+example of what?
+A. Geo-tagging
+B. Symmetric encryption
+C. Zig-zag cipher
+I D. Steganography
+E. Advanced persistent threat
+Why: Steganography is the practice of hiding secret data within an ordinary, non-secret file (like an image or application
+code) to avoid detection.
+Q40.
+What protocol associates a Media Access Control (MAC) address with an Internet Protocol (IP) address?
+A. DNS
+B. MACIP
+C. Ethernet
+D. ICMP
+I E. ARP
+Why: ARP (Address Resolution Protocol) maps IP addresses to MAC addresses at Layer 2. When a device wants to
+communicate on a LAN, it broadcasts an ARP request to find the MAC address matching a known IP.
+Q41.
+To correctly forward messages to their final destination, routers look at what type of addresses?
+A. Domain names
+B. URLs
+C. MAC addresses
+I D. IP addresses
+E. Port numbers
+Why: Routers operate at Layer 3 (Network layer) and use IP addresses to make forwarding decisions. Switches use
+MAC addresses (Layer 2).
+Chapter 10 — Network Security Appliances
+Q16.
+What is a security appliance that inspects incoming and outgoing traffic to determine whether to allow or deny a
+packet based on IP addresses, port numbers, and the protocol used?
+I A. Rule-based Firewall
+B. Network protocol analyzer
+C. Proxy Server
+D. Router
+E. Network Intrusion Detection System (NIDS)
+Why: A Rule-based Firewall uses defined rules based on IP addresses, ports, and protocols to filter traffic. A NIDS only
+detects, it doesn't block.
+Q17.
+A proxy server hides internal IP addresses. Which of the following plays the role of a proxy server in addition to
+its main functionality?
+A. Asymmetric Server Cluster
+B. Network Intrusion Detection System (NIDS)
+C. DNS server
+I D. Network Address Translation Gateway
+E. Honeypot
+Why: A NAT Gateway replaces private IP addresses with a public IP — effectively hiding internal endpoints from the
+internet, just like a proxy server does.
+Q18.
+Which of the following best describes Network Address Translation (NAT)?
+A. Translating the geolocation of a wireless network to find its address
+I B. Replacing the private IP address of the sender with the public IP address of the main gateway
+C. Determining which application should receive a packet based on port number
+D. Translating the MAC address of a NIC to find the manufacturer ID
+E. Resolving a qualified domain name into an IP address
+Why: NAT translates private internal IP addresses to a single public IP address when packets leave the network —
+allowing multiple devices to share one public IP.
+Q19.
+A new policy states all network traffic must be encrypted. Soon after, the NIDS reports zero suspicious traffic.
+What does this mean?
+I A. The NIDS is now unable to detect traffic since traffic is encrypted
+B. The policy is only successful temporarily until attackers figure out keys
+C. The policy was wrong and useless since it allowed attackers to shut down the NIDS
+D. The policy was successful in preventing all attacks
+E. NIDS must be given longer time to build a new baseline
+Why: NIDS works by inspecting packet payloads for known attack signatures. When traffic is encrypted, the NIDS cannot
+read the payload — so it reports zero suspicious activity, not zero attacks.
+Q20.
+Which is most effective to prevent exfiltration of private data via employees emailing data to wrong recipients?
+I A. DLP
+B. NIDS
+C. Reverse proxy
+D. VPN
+E. S/MIME
+Why: Data Loss Prevention (DLP) tools specifically monitor and control data transfers, blocking or alerting when sensitive
+data is sent to unauthorized destinations.
+Q21.
+What do most websites use to overcome the fact that HTTP is a stateless protocol?
+A. Deploy a stateful firewall between the gateway and the web server
+B. Use IPsec to encrypt all traffic
+I C. Use cookies or session IDs
+D. Use the secure version HTTPS
+E. Force users to subscribe before accessing dynamic web pages
+Why: HTTP is stateless — it doesn't remember previous requests. Cookies and session IDs are used to maintain state
+(e.g., keeping a user logged in).
+Q46.
+Which should be implemented to provide secure login by encrypting all credentials when remotely accessing
+and configuring servers and network devices?
+A. FTP
+B. RDP
+I C. SSH
+D. Telnet
+E. SRTP
+Why: SSH (Secure Shell) provides encrypted remote access to servers and network devices. Telnet and FTP transmit
+data in plaintext — SSH replaced Telnet for secure remote administration.
+Q47.
+A user installs a VPN app and runs it before using the Internet when connected to public Wi-Fi — routing ALL
+traffic through the VPN. This is an example of what?
+A. Web Application Firewall (WAP)
+B. Data loss prevention by double encryption
+C. Site-to-site VPN
+I D. Full tunnel VPN
+E. Split tunnel VPN
+Why: A Full Tunnel VPN routes ALL traffic through the VPN tunnel — protecting everything when on public Wi-Fi. Split
+tunnel only routes some traffic through VPN.
+Chapter 11 — Wireless LAN Security
+Q22.
+A user is trying to connect to a Wi-Fi network that uses WPA2-Enterprise mode. Which of the following
+authenticates the user and grants/rejects access?
+A. The switch
+B. The gateway
+I C. The RADIUS server
+D. The access point
+E. The client laptop
+Why: In WPA2-Enterprise, a RADIUS server handles authentication. The access point forwards credentials to the
+RADIUS server, which approves or denies access.
+Q23.
+When Sara connects to the mall's public Wi-Fi, a web page opens asking for her phone number to receive a
+password via SMS. What type of AP is this?
+A. Fat AP
+B. Thin AP
+C. Rogue AP
+D. Controller AP
+I E. Captive portal AP
+Why: A Captive Portal AP redirects users to a web page for authentication (phone verification, terms acceptance, etc.)
+before granting internet access — common in malls, hotels, and cafes.
+Q24.
+Which of the following access points is most likely to be set up by an attacker?
+A. Fat AP
+B. RADIUS AP
+I C. Evil twin
+D. Thin AP
+E. Controller AP
+Why: An Evil Twin is a rogue AP set up by an attacker that mimics a legitimate AP's SSID. Users unknowingly connect to
+it, allowing the attacker to intercept their traffic.
+Q25.
+The Extensible Authentication Protocol (EAP) is used with what Wi-Fi security solution?
+A. MAC address filtering
+I B. WPA2-Enterprise mode
+C. WPS
+D. DHCP
+E. WEP
+Why: EAP is an authentication framework used with WPA2-Enterprise (802.1X). It allows various authentication methods
+through a RADIUS server.
+Q26.
+To use WPA2-Enterprise in a WLAN, what additional component needs to be added to the network?
+I A. Authentication server
+B. Web server
+C. Rogue access point
+D. DHCP server
+E. VPN concentrator
+Why: WPA2-Enterprise requires an authentication server (specifically a RADIUS server) to handle user credential
+verification — distinguishing it from WPA2-Personal (pre-shared key).
+Chapter 12 — Access Control, IR & Policies
+Q27.
+The CISO requested a report on potential areas of improvement after a security incident. Which incident
+response step is the CISO requesting?
+A. Identification
+I B. Lessons learned
+C. Eradication
+D. Preparation
+E. Containment
+Why: The 'Lessons Learned' phase involves reviewing the incident, documenting findings, and identifying improvements
+to prevent recurrence.
+Q28.
+From the viewpoint of the organization being tested, what is the most important rule of engagement when
+conducting a pen test?
+A. Reporting
+B. Establish persistence
+C. Reconnaissance
+D. Initial Exploit
+I E. Authorization
+Why: Authorization is the most critical rule — the penetration test MUST be authorized in writing. Without it, the 'pen
+tester' is committing illegal hacking.
+Q29.
+Which of the following contains a set of rules to use the system of an organization securely, and states the
+consequences to employees who don't follow these rules?
+A. Education and staff training
+B. Network security
+I C. Security policy
+D. Industrial camouflage
+E. Human Resources and staffing
+Why: A Security Policy is a formal document that defines the rules for system use and outlines consequences for
+violations — the foundation of an organization's security posture.
+Q30.
+What principle is used by a system designed so that the person claiming an expense is different from the
+person approving that expense claim?
+A. Fault tolerance principle
+B. Mandatory Approval Control (MAC) principle
+I C. Separation of duties principle
+D. Approval redundancy principle
+E. Principle of least privilege
+Why: Separation of Duties ensures that no single person can complete a critical task alone — requiring two different
+people for claiming and approving prevents fraud and errors.
+Q31.
+Which type of errors could allow an imposter to gain access to a system that uses biometrics for authentication?
+A. Access control list (ACL)
+B. False entrance
+C. Single Sign-On (SSO)
+I D. False positive
+E. Twice failing authentication (2FA)
+Why: A False Positive in biometrics means the system incorrectly accepts an unauthorized person as legitimate —
+allowing an imposter to gain access.
+Q32.
+What type of Access Control scheme is best suited in an Amazon warehouse where hundreds of employees
+who do the same job require the same access rights?
+A. RBAC (Rule Based Access Control)
+B. MAC (Mandatory Access Control)
+C. DAC (Discretionary Access Control)
+D. FCFS (First Come First Served Access Control)
+I E. RBAC (Role Based Access Control)
+Why: Role-Based Access Control (RBAC) assigns permissions based on job roles — perfect for large organizations
+where many employees share the same duties and need identical access rights.
+Q33.
+Which of the following is the best to ensure the availability of data?
+A. Data loss prevention
+B. Data encryption
+C. Data exfiltration
+I D. Data backup
+E. Data classification
+Why: Data backup ensures availability — if data is lost, corrupted, or destroyed, backups allow restoration. CIA triad:
+Confidentiality (encryption), Integrity (hashing), Availability (backup).
+Q34.
+Due to end of lease, an IT company must vacate its main office and move to an alternative location. Which plan
+will the company most likely reference?
+A. The industrial camouflage plan
+B. The incident response plan (IRP)
+C. The data retention policy
+D. The mandatory vacation policy
+I E. The business continuity plan (BCP)
+Why: The Business Continuity Plan (BCP) provides guidance for maintaining operations during disruptions — including
+relocating to an alternative site. IRP is for security incidents, not relocations.
+Q35.
+A system administrator finds malware spreading in the network. What is the best source of information for
+reacting to this problem?
+I A. The organization's IRP (Incident Response Plan)
+B. Videos posted by script kiddies on YouTube
+C. The organization's server protection specification document
+D. The organization's access control matrix
+E. A malware analysis textbook
+Why: The IRP (Incident Response Plan) is the official, pre-approved document that provides step-by-step procedures for
+responding to security incidents like malware outbreaks.
+Q36.
+Identification is a process to distinguish one person from another. On a computer, what is commonly used for
+identification?
+I A. Username
+B. Card
+C. Fingerprint
+D. Access Control List (ACL)
+E. Password
+Why: Identification = who you claim to be → Username. Authentication = proving that claim → Password/fingerprint.
+Q50.
+An investigation shows users use the same credentials across systems and some credentials have been
+exfiltrated. Which would you recommend to implement immediately?
+A. Implement system lockout using door locks
+I B. Enable multi-factor authentication (MFA)
+C. Force minimum password length
+D. Limit the number of incorrect login attempts
+E. Password hashing
+Why: MFA is the most effective IMMEDIATE countermeasure against credential stuffing/reuse. Even if an attacker has
+the correct password, they cannot log in without the second factor.
+Cryptography — Encryption, Hashing & Protocols
+Q37.
+What is an advantage of symmetric encryption over public key encryption?
+A. It can be used to digitally sign messages
+I B. It is faster
+C. It is slower
+D. Less keys in total since only one key is needed between every pair
+E. Each person only ever needs a key pair: one private and one public
+Why: Symmetric encryption uses the same key for encryption and decryption, making it significantly faster than
+asymmetric (public key) encryption — ideal for bulk data encryption.
+Q38.
+What is an advantage of public key encryption over symmetric key encryption?
+I A. It can be used to digitally sign messages
+B. It requires relatively short keys
+C. It is slower, which delays hackers attempting to guess passwords
+D. You can use the same key to encrypt and decrypt
+E. It is faster, which improves communication speed
+Why: Public key (asymmetric) encryption uses a private key to digitally sign messages, allowing recipients to verify
+authenticity using the sender's public key — symmetric encryption cannot do this.
+Q39.
+Using public key cryptography, what should Samer use to encrypt a message sent to Ali so that the
+confidentiality of the message is guaranteed?
+A. Samer's private key and Ali's public key
+B. Ali's private and Samer's public key
+C. Only Samer's private key
+I D. Only Ali's public key
+E. Only Samer's public key
+Why: To guarantee confidentiality, encrypt with the recipient's (Ali's) public key — only Ali can decrypt with his private
+key.
+Q42.
+Which of the following can be used to compare data and obfuscate leaked passwords?
+A. Masking
+B. Symmetric encryption
+I C. Hashing
+D. Steganography
+E. Sideloading
+Why: Hashing is a one-way function that converts data into a fixed-length digest. Passwords are stored as hashes —
+even if the hash leaks, the original password is not revealed.
+Q43.
+Which of the following protocols is used to secure e-mail communication?
+A. IPsec
+I B. S/MIME
+C. SSH
+D. HTTP
+E. HTTPS
+Why: S/MIME (Secure/Multipurpose Internet Mail Extensions) provides encryption and digital signatures for email,
+ensuring email confidentiality and authenticity.
+Q44.
+What is a term used to measure the strength of a password?
+A. Key stretching
+B. Password management application
+C. Password salting
+D. Authentication
+I E. Entropy
+Why: Entropy measures the randomness/unpredictability of a password. Higher entropy = stronger password. A
+password with more random characters has higher entropy and is harder to crack.
+Q45.
+A password cracking program attempts to use a list of common words in the English language to crack a
+password. What is this attack called?
+A. An offline brute force attack
+B. A password guessing attack
+I C. A dictionary attack
+D. A credential stuffing attack
+E. A password spraying attack
+Why: A Dictionary Attack uses a pre-compiled list of words (dictionary) to guess passwords. It's faster than brute force
+but only works if the password is a common word or phrase.
+Pen Testing & Threats — Vulnerability Assessment
+Q48.
+At what stage of a pen test does the attacking team gather information about the system being tested?
+A. Establishing persistence
+I B. Reconnaissance
+C. Data exfiltration
+D. Lateral moving
+E. Initial exploit
+Why: Reconnaissance is the first phase of a penetration test — gathering information about the target: IP addresses,
+open ports, services, employees, etc.
+Q49.
+What team are the referees who enforce the rules of engagement in a pen test?
+I A. White team
+B. Black team
+C. Blue team
+D. Red team
+E. Purple team
+Why: White Team = Referees/managers who set and enforce rules of engagement. Red Team = Attackers. Blue Team =
+Defenders. Purple Team = Combined red+blue.
+Q51.
+Which of the following statements best describes zero-day vulnerabilities?
+A. A zero-day vulnerability is one that was exploited by a script kiddie with zero days of official training
+I B. A zero-day vulnerability is initially undetectable, and no patch for it exists yet
+C. Zero-day vulnerabilities are now in the past, they were associated with the Y2K problem
+D. Zero-day vulnerabilities are always exploited by logic bombs on a specific day
+E. Discovering zero-day vulnerabilities is always performed via bug bounty programs
+Why: A Zero-day vulnerability is a software flaw unknown to the vendor — meaning no patch exists yet. Attackers exploit
+it before the developer has 'zero days' to fix it.
+PART 3 — STUDY GUIDE: Essay Questions
+Essay Q1. Discuss TWO of the THREE types of memory vulnerabilities in software applications. Provide
+enough details to cover how the vulnerability is developed and what could happen if it's exploited, with
+an example if possible.
+Memory Leak
+•
+How it develops: An application dynamically allocates memory (e.g., using malloc() in C) but due to a
+programming error, it never frees that memory when finished using it.
+•
+Impact: Over time, the available memory is consumed, causing the application or system to slow down and
+eventually crash. An attacker can exploit this to cause a Denial of Service.
+•
+Example: A web server allocates memory for each connection but never releases it — after thousands of
+connections, the server runs out of RAM and crashes.
+Buffer Overflow
+•
+How it develops: A process tries to store more data in a memory buffer (a fixed-length space in RAM) than it
+was designed to hold. The extra data overwrites adjacent memory.
+•
+Impact: The attacker can overwrite the return address of a function to redirect execution to malicious code
+(shellcode), gaining arbitrary code execution with the application's privileges.
+•
+Example: A login form accepts a username with no length limit. An attacker inputs 500 characters —
+overflowing the 64-byte buffer and overwriting the return pointer to execute malicious code.
+Integer Overflow (Bonus)
+•
+How it develops: An attacker changes the value of a variable to a number outside the range its data type
+can hold. For an 8-bit unsigned int (max 255), storing 256 causes the value to wrap around to 0.
+•
+Impact: This can bypass security checks (e.g., a size check that incorrectly calculates a negative value)
+leading to buffer overflows or incorrect program logic.
+Essay Q2. Describe Wireless Denial of Service (DoS) Attacks including TWO of the THREE different
+possible ways an attacker may utilize to launch such an attack and the steps involved.
+Definition: A Wireless DoS attack prevents legitimate devices from connecting to or communicating with a
+WLAN by disrupting the wireless medium.
+Method 1 — RF Jamming
+•
+Steps: The attacker uses an RF transmitter to flood the wireless spectrum with strong interference signals
+on the same frequency as the target WLAN (e.g., 2.4 GHz or 5 GHz). This creates so much noise that
+legitimate devices cannot decode signals from the AP.
+•
+Effect: All devices in range are disconnected; no communication with the AP is possible.
+Method 2 — Disassociation Attack (Deauth Attack)
+•
+Step 1: The attacker captures the MAC address of a legitimate client connected to the AP.
+•
+Step 2: The attacker crafts a spoofed disassociation (or deauthentication) frame using that MAC address.
+•
+Step 3: The AP receives this frame thinking the client requested disconnection, and drops the client.
+•
+Step 4: The client continuously tries to reconnect, but the attacker keeps sending deauth frames.
+•
+Effect: Targeted or broadcast deauth frames can disconnect one or all clients from the WLAN indefinitely.
+Method 3 — Duration Field Manipulation (Bonus)
+•
+Steps: The attacker alters the Duration field in wireless frames (especially in RTS/CTS handshake), setting
+it to a maximum value.
+•
+Effect: All other devices on the network respect this duration value and defer their transmissions — blocking
+all legitimate communication while the attacker holds the wireless medium.

@@ -1,0 +1,327 @@
+11-Network Security
+DACS 2201 / 11-NETWORK SECURITY
+1
+Learning Objectives
+•
+List the different types of network security appliances and how 
+they can be used.
+•
+Describe some of the network security technologies and how they 
+can protect networks.
+DACS 2201 / 11-NETWORK SECURITY
+2
+Security Appliances & Security Technologies
+•
+Network security can be achieved by using appliances and technologies.
+•
+Modern networks can be equipped with appliances that are dedicated to secure networks like:
+•
+Firewalls
+•
+Proxy servers
+•
+Deception instruments
+•
+Intrusion detection and prevention systems
+•
+In addition, standard networking devices (such as switches and routers) have security features that 
+can be utilized to secure networks.
+•
+Using the security features in networking devices along with the security appliances results in a 
+layered approach that improves the security.
+DACS 2201 / 11-NETWORK SECURITY
+3
+Firewalls
+•
+A firewall uses bidirectional inspection to examine outgoing and 
+incoming packets.
+•
+Rule-based firewalls block/allow traffic based on specific criteria or 
+rules. These rules may contain parameters such as:
+•
+Source/destination addresses and port numbers. 
+•
+The protocol used (such as TCP, UDP, ICMP, or IP).
+•
+Traffic direction: incoming (ingress), outgoing (egress), or both.
+•
+Time, priority, and context (e.g., geographical location).
+•
+Policy-based firewalls are more flexible and allow more generic 
+statements instead of specific rules. For example, "allow 
+management traffic from trusted networks*".
+•
+Content/URL filtering firewalls can monitor websites and assess web 
+pages to create whitelists and blacklists of specific URLs.
+DACS 2201 / 11-NETWORK SECURITY
+4
+Firewall Categories (1)
+•
+Stateful vs. stateless
+•
+A stateless firewall looks at a packet and permits or denies it based solely on the firewall rules.
+•
+A stateful firewall applies the rules but also keeps a record of the state of a connection. That is, it 
+doesn't let an incoming packet pass if the internal endpoint did not previously make a request*.
+•
+Hardware vs. software
+•
+A software firewall runs as a program or service on a device. All modern OSs include a host-
+based firewall such as Microsoft Windows Defender Firewall on Windows (see next slide).
+•
+A hardware firewall is a specialized separate device that inspects traffic and is often situated 
+behind the router to protect the internal LAN (see the next to next slide).
+•
+Open source vs. proprietary
+•
+An open-source firewall is often free and incorporates more features, whereas a proprietary 
+firewall is built by an entity who has exclusive rights to the source code, but they provide 
+customer service to their product. 
+DACS 2201 / 11-NETWORK SECURITY
+5
+Firewall Categories (2)
+DACS 2201 / 11-NETWORK SECURITY
+6
+Firewall Categories (3)
+DACS 2201 / 11-NETWORK SECURITY
+7
+Specialized Firewalls
+•
+Web Application Firewall (WAF)
+•
+Looks at the HTTP traffic and can block specific websites and some web attacks such as cross-site 
+scripting and SQL injection.
+•
+Network Address Translation Gateway
+•
+Network Address Translation (NAT) is a technique to replace the private IP address of an endpoint with 
+the public IP address of the gateway (or external router) as a packet leaves a network.
+•
+A record is kept so that when a packet is returned, the process is reversed.
+•
+The NAT gateway provides security as it hides the private IP addresses of internal devices. 
+•
+Next Generation Firewall (NGFW)
+•
+NGFW provides advanced functionality as it filters packets based on applications or by using deep packet 
+inspection and thus can examine the payloads of packets and determine if they are carrying malware.
+•
+Unified Threat Management (UTM)
+•
+UTM is a device that combines several security functions such as packet filtering, antispam, antiphishing, 
+antispyware, encryption, intrusion protection, and web filtering.
+DACS 2201 / 11-NETWORK SECURITY
+8
+Proxy Servers (1)
+•
+Proxies are devices that act as substitutes on behalf of the primary device.
+•
+A forward proxy is a computer or an application that intercepts user requests from the internal secure 
+network and processes the requests on behalf of the user.
+•
+Instead of the endpoint connecting directly to the remote server to request a file or a web page, it 
+connects to the proxy.
+•
+If the proxy cached the file or the page from a previous request, it sends it to the endpoint. 
+Otherwise, it requests it from the remote server using its own IP address.
+•
+A reverse proxy routes requests coming from an external network to the correct internal server.
+•
+A proxy server can provide a degree of protection as:
+•
+It can look for malware by intercepting it before it reaches the internal endpoint.
+•
+It can hide the IP address of endpoints inside the secure network since only the proxy server's IP 
+address is used on the open Internet.
+DACS 2201 / 11-NETWORK SECURITY
+9
+Proxy Servers (2)
+DACS 2201 / 11-NETWORK SECURITY
+10
+Deception Instruments (1)
+•
+Deception instruments direct threat actors away from a valuable asset to something that has little or 
+no value.
+•
+Threat actors can be tricked into thinking their attack was successful when in reality it's not.
+•
+A honeypot is a computer located in an area with limited security that serves as bait to threat actors.
+•
+It is intentionally configured with security vulnerabilities so that it is open to attacks.
+•
+The security personnel can use it to deflect or redirect threat actors' attention away from 
+legitimate servers, i.e., threat actors will waste their time and energy attacking the decoy server.
+•
+The security personnel may also use it to study the techniques used by threat actors.
+•
+A low-interaction honeypot may contain only a login prompt to collect attackers' IP addresses.
+•
+A high-interaction honeypot may contain honey files (fake data) and can be used to study attack 
+techniques and learn about what information the attackers are seeking.
+•
+A honeynet is usually a group of honeypots.
+DACS 2201 / 11-NETWORK SECURITY
+11
+Deception Instruments (2)
+•
+A sinkhole is a bottomless pit designed to steer unwanted traffic away from its intended destination to 
+another device.
+•
+The threat actor is deceived into thinking the attack is successful.
+•
+A DNS sinkhole changes a normal DNS request to a pre-configured IP address that points to a firewall 
+with a rule of Deny set for all packets.
+•
+This way, every packet is dropped with no return information provided to the sender.
+•
+This is useful to counteract DDoS attacks.
+•
+Packets could also be collected and saved for later examination.
+DACS 2201 / 11-NETWORK SECURITY
+12
+Intrusion Detection and Prevention Systems (1)
+•
+An intrusion detection system (IDS) can detect an attack as it occurs.
+•
+An intrusion prevention system (IPS) attempts to block the attack.
+•
+An HIDS/HIPS is usually a software installed on an endpoint. Whereas an NIDS/NIPS is installed on 
+networks and typically resides on a router or a firewall.
+•
+These systems examine the network traffic to monitor activities, transactions, or behavior so that 
+security-related anomalies can be detected.
+•
+Anomaly-based monitoring systems first establish a baseline of normal activities (user logins, login 
+locations, file downloads/uploads, etc.), the current detected behavior is then compared against the 
+baseline.
+•
+Whenever activity deviates significantly from the baseline, an alarm is raised.
+•
+Signature-based monitoring systems look for well-known attack signature patterns much like antivirus 
+scanning.
+•
+These systems require access to an updated database of signatures.
+DACS 2201 / 11-NETWORK SECURITY
+13
+Intrusion Detection and Prevention Systems (2)
+•
+Behavior-based monitoring systems take an adaptive approach by continuously analyzing the behavior of 
+processes or programs and alert the user when abnormal behavior is detected.
+•
+For example, OneDrive notifies the user when multiple files are deleted at once.
+•
+Heuristic monitoring systems use experience-based techniques.
+•
+They attempt to answer the question "Will this do something harmful if it is allowed to execute?"
+•
+For example, a program scanning all ports or network nodes is immediately stopped or reported.
+•
+An inline NIDS/NIPS is connected directly to the network and monitors the flow of data as it occurs.
+•
+The traffic is routed through the device which enables it to block traffic.
+•
+This may cause service disruption if it falsely detects an abnormality.
+•
+A passive NIDS/NIPS is connected to a port on a switch and receives a copy of network traffic.
+•
+It may only raise a false alarm if it falsely detects an abnormality.
+•
+A common security trade-off is that NIDS/NIPS and NGFW cannot sniff/inspect encrypted network traffic 
+without access to the encryption keys.
+DACS 2201 / 11-NETWORK SECURITY
+14
+Security Technologies
+•
+Some security technologies can be found in both standard networking devices (switches and routers) 
+and specialized security appliances (firewalls, proxies, IDS/IPS systems).
+•
+We will be looking at Access Technologies that are designed to grant or deny access including:
+•
+Access Control Lists
+•
+Virtual Private Networks
+•
+Data Loss Prevention
+DACS 2201 / 11-NETWORK SECURITY
+15
+Access Control Lists
+•
+An Access Control List (ACL) contains rules that administer the availability of digital assets by granting 
+or denying access to the assets.
+•
+Filesystem ACLs filter access to files and directories on an endpoint by telling the OS (e.g., Linux) 
+who can access the file and what privileges they are allowed.
+•
+Networking ACLs filter access to a network and are often found on routers.
+•
+They can restrict known vulnerable protocols (e.g., Telnet) from entering the network.
+•
+They can also protect against IP spoofing that imitates another computer's IP address by 
+blocking known unused and untrusted addresses using explicit allow and deny statements.
+DACS 2201 / 11-NETWORK SECURITY
+16
+Virtual Private Networks
+•
+A Virtual Private Network (VPN) is a security technology that enables authorized users to use an 
+unsecured public network (the Internet) as if it were a secure private network.
+•
+It does this by encrypting all data transmitted between the remote endpoint and the network, not 
+just specific documents or files.
+•
+A remote access VPN is a user-to-LAN connection for remote users*.
+•
+A site-to-site VPN allows multiple sites to connect to other sites over the Internet.
+•
+A full tunnel sends all traffic to the VPN concentrator and protects it**.
+•
+A split tunnel routes only some traffic (such as private enterprise data) over the secure VPN, while 
+other traffic (such as personal email and web surfing) is routed directly through the Internet.
+•
+This helps preserve bandwidth.
+•
+The Layer 2 Tunneling Protocol (L2TP) is used in VPNs but does not offer encryption or protection, so 
+it's often paired with other protocols such as IPsec and SSL/TLS to provide secure VPNs.
+DACS 2201 / 11-NETWORK SECURITY
+17
+Data Loss Prevention (1)
+•
+Many employees mishandle the organization's confidential data (such as reports, credit card numbers 
+of customers, or source code of developed software) by:
+•
+Sending the data to their private email accounts or downloading the data on personal devices so 
+they can easily access it when needed.
+•
+Sending the confidential data to the wrong recipients (via email attachments).
+•
+Data Loss Protection (DLP) is a system of security tools that is used to recognize and manage handling 
+of data that is critical to the organization.
+•
+Most DLP systems use content inspection to prevent disclosing private data by monitoring who is 
+accessing it, where it is stored, and where it is going.
+•
+An administrator creates DLP rules based on the data identified as sensitive and the policy.
+•
+These rules are loaded into a DLP server.
+•
+When a policy violation is detected by a DLP agent, it is reported back to the DLP server.
+•
+The data can be blocked, quarantined, or an alert is sent to a supervisor.
+DACS 2201 / 11-NETWORK SECURITY
+18
+Data Loss Prevention (2)
+•
+Data Loss prevention may also use encryption to protect the data.
+•
+However, this may pose barriers for the recipient to decrypt it.
+•
+When the data is used only for testing purposes, tokenization can be used to obfuscate sensitive data 
+elements, such as an account number, into a random string of characters*.
+•
+The original sensitive data and the token are stored in a database called a token vault so that if 
+the actual data element is needed, it can be retrieved. 
+DACS 2201 / 11-NETWORK SECURITY
+19
+The End
+DACS 2201 / 11-NETWORK SECURITY
+20
+End of Slide Set

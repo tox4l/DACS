@@ -1,0 +1,357 @@
+Cybersecurity Final Exam
+64 Multiple Choice Questions + 4 Written Response Questions
+G Green bold = Correct Answer
+MULTIPLE CHOICE QUESTIONS (64 Questions × 1 pt each)
+Q1. Which component of the CIA triad ensures that information is accurate and unaltered?
+I A. Confidentiality
+G B. Integrity
+I C. Availability
+I D. Authentication
+Q2. An organization's trade-off between high security and user convenience illustrates the balance
+between security and ____.
+I A. Risk
+G B. Convenience/Usability
+I C. Cost
+I D. Performance
+Q3. Data being transmitted across a network cable is categorized as:
+I A. Data at rest
+I B. Data in use
+G C. Data in transit
+I D. Data archived
+Q4. A hacker motivated by political beliefs to deface a government website is best classified as a:
+I A. Script kiddie
+G B. Hacktivist
+I C. Insider
+I D. State actor
+Q5. The pathway an attacker uses to enter a system is known as a(n):
+I A. Exploit
+G B. Attack vector
+I C. Vulnerability
+I D. Payload
+Q6. Which term is defined as the probability that a threat will exploit a vulnerability?
+I A. Impact
+I B. Exploit
+G C. Risk
+I D. Asset
+Q7. Software that scans for weaknesses without exploiting them is conducting a(n):
+I A. Credentialed scan
+G B. Nonintrusive vulnerability scan
+I C. Penetration test
+I D. Active reconnaissance
+Q8. During a penetration test, the rule set that defines scope, timing, and communication is called:
+I A. Engagement letter
+G B. Rules of engagement
+I C. Service-level agreement
+I D. Acceptable use policy
+Q9. Malware that encrypts data and demands payment for a key is:
+I A. Spyware
+G B. Ransomware
+I C. Rootkit
+I D. Adware
+Q10. A fileless virus primarily resides and executes in:
+I A. BIOS firmware
+G B. RAM
+I C. Boot sector
+I D. Cloud storage
+Q11. Which cipher substitutes each letter with the letter three positions down the alphabet?
+I A. Vigenère cipher
+G B. Caesar cipher
+I C. Rail Fence cipher
+I D. Pigpen cipher
+Q12. Kerckhoff's principle states that secrecy of a cryptosystem should rely on:
+I A. Algorithm secrecy
+G B. Key secrecy
+I C. Obscurity of hardware
+I D. Hash functions
+Q13. A hashing algorithm must resist which of the following to be considered secure?
+G A. Collisions
+I B. Symmetry
+I C. Key reuse
+I D. Transposition
+Q14. AES is classified as a(n):
+I A. Hash algorithm
+I B. Asymmetric cipher
+G C. Symmetric block cipher
+I D. Steganography tool
+Q15. Diffie-Hellman is used primarily for:
+I A. File encryption
+G B. Key exchange
+I C. Digital signatures
+I D. Message hashing
+Q16. An example of social engineering that tricks victims into providing credentials through email is:
+G A. Spear phishing
+I B. Smishing
+I C. Vishing
+I D. Dumpster diving
+Q17. Which vulnerability occurs when a program stores data outside the bounds of allocated memory?
+G A. Buffer overflow
+I B. Memory leak
+I C. Integer overflow
+I D. Race condition
+Q18. BitLocker and FileVault are examples of:
+I A. Network encryption protocols
+G B. Full-disk encryption solutions
+I C. Tokenization services
+I D. Cloud firewalls
+Q19. The primary goal of defense-in-depth is to:
+I A. Eliminate all vulnerabilities
+G B. Provide multiple overlapping security controls
+I C. Increase performance
+I D. Document compliance
+Q20. When an attacker tailgates into a secure building, they are exploiting a weakness in:
+I A. Logical controls
+I B. Administrative controls
+G C. Physical controls
+I D. Encryption controls
+Q21. Injecting JavaScript into a vulnerable web page that is then executed by other users is:
+I A. SQL injection
+G B. Cross-site scripting (XSS)
+I C. CSRF
+I D. Command injection
+Q22. Which cookie-based attack forces a user's browser to execute unwanted actions on a site where
+they're authenticated?
+I A. XSS
+G B. CSRF
+I C. Session fixation
+I D. SQL injection
+Q23. Failing to free dynamically allocated memory can lead to a ____ that depletes system resources.
+I A. Buffer overflow
+G B. Memory leak
+I C. DLL hijack
+I D. Logic bomb
+Q24. An EDR platform differs from legacy antivirus in that it:
+I A. Runs only signature scans
+G B. Aggregates endpoint telemetry for behavioral analytics
+I C. Blocks only file-based malware
+I D. Requires no agents
+Q25. Mobile device jailbreak/rooting primarily enables:
+I A. OTA updates
+G B. Sideloading unapproved apps
+I C. MDM enrollment
+I D. Full-disk encryption
+Q26. Which mobile connectivity method enables a phone to share its Internet connection with a laptop
+over Wi-Fi?
+I A. NFC
+G B. Hotspot/tethering
+I C. Bluetooth LE advertisements
+I D. USB OTG
+Q27. IoT devices are commonly insecure because they:
+I A. Operate on isolated networks
+I B. Cannot run Linux
+G C. Ship with default credentials and limited patching ability
+I D. Use WPA3 by default
+Q28. SCADA systems are typically found in:
+I A. E-commerce websites
+G B. Industrial control networks
+I C. Social media apps
+I D. Mobile banking
+Q29. A Business Impact Analysis (BIA) is used to:
+I A. Assign VLANs
+G B. Identify critical processes and impact of downtime
+I C. Configure firewalls
+I D. Encrypt backups
+Q30. Server clustering that keeps a standby server idle until failover is called:
+I A. Symmetric clustering
+G B. Asymmetric clustering
+I C. Round-robin clustering
+I D. Grid computing
+Q31. Which network layer attack maps IP addresses to attacker MAC addresses to intercept traffic?
+I A. MAC flooding
+G B. ARP poisoning
+I C. DNS hijacking
+I D. Smurf
+Q32. Overflowing a switch CAM table with bogus MACs to force broadcast is:
+G A. MAC flooding
+I B. ARP spoofing
+I C. IP spoofing
+I D. VLAN hopping
+Q33. DNSSEC was designed primarily to defend against:
+I A. DDoS
+G B. DNS spoofing/poisoning
+I C. MITM over TLS
+I D. Email spam
+Q34. Video surveillance cameras fall under which physical security category?
+I A. External perimeter sensors
+G B. Internal physical controls
+I C. Logical controls
+I D. Administrative controls
+Q35. Stateful firewalls track ____ to make allow/deny decisions.
+I A. Usernames
+G B. Connection/session state
+I C. MAC addresses only
+I D. Application hashes
+Q36. A next-generation firewall (NGFW) typically adds which capability beyond traditional packet
+filtering?
+G A. Deep packet inspection and application awareness
+I B. DHCP services
+I C. Power redundancy
+I D. GPS tracking
+Q37. A reverse proxy is generally positioned to:
+I A. Cache outbound traffic from clients
+G B. Route inbound requests to internal servers securely
+I C. Perform ARP resolution
+I D. Provide DHCP addresses
+Q38. A sinkhole is deployed mainly to:
+I A. Attract attackers for research
+G B. Redirect malicious traffic away from production systems
+I C. Segment VLANs
+I D. Generate encryption keys
+Q39. Anomaly-based IDS first establishes a baseline of:
+I A. Known signatures
+G B. Normal behavior
+I C. Hash values
+I D. ACL entries
+Q40. A passive NIDS differs from an inline NIPS because it:
+I A. Can drop malicious packets
+G B. Simply monitors traffic without blocking
+I C. Performs DHCP
+I D. Encrypts packets
+Q41. An ACL on a router that denies source IP 10.0.0.0/8 from the Internet is an example of:
+I A. Filesystem ACL
+G B. Network ACL
+I C. Capability list
+I D. Tokenization
+Q42. A VPN split-tunnel configuration sends:
+I A. All traffic through the VPN
+G B. Only selected (corporate) traffic through the VPN
+I C. No encrypted traffic
+I D. Only VoIP
+Q43. Tokenization protects data by:
+I A. Encrypting it with AES
+G B. Replacing sensitive fields with random tokens stored in a vault
+I C. Hashing it with SHA-256
+I D. Compressing it
+Q44. An evil twin attack involves:
+I A. Setting up an AP with strong WPA3
+G B. Mimicking a legitimate SSID to trick users
+I C. Flooding RF spectrum
+I D. Poisoning ARP tables
+Q45. RF jamming aims to create a wireless ____ attack.
+I A. Eavesdropping
+G B. Denial of service
+I C. Privilege escalation
+I D. SQL injection
+Q46. WPA3 introduces SAE to strengthen which part of Wi-Fi security?
+I A. Physical layer modulation
+G B. Handshake authentication
+I C. Radio power limits
+I D. SSID broadcast
+Q47. A heat map in a site survey shows:
+I A. Firmware versions
+G B. Signal strength distribution
+I C. IP addresses
+I D. DNS zones
+Q48. The first phase of incident response per NIST guidance is:
+I A. Containment
+G B. Preparation
+I C. Eradication
+I D. Recovery
+Q49. Eradication in incident response focuses on:
+I A. Deleting backups
+G B. Removing root cause malware/vulnerabilities
+I C. Rebuilding public trust
+I D. Taking lessons learned
+Q50. A cold recovery site provides:
+I A. Fully operational mirrored systems
+G B. Only space and power—equipment must be installed
+I C. Real-time replication
+I D. Instant cutover
+Q51. Principle of least privilege is enforced to reduce:
+I A. Password length
+G B. Potential damage from compromised accounts
+I C. Encryption overhead
+I D. Patch frequency
+Q52. Job rotation helps prevent fraud by:
+I A. Mandating absence to uncover wrongdoing
+I B. Requiring multifactor authentication
+I C. Limiting user privileges
+G D. Distributing critical tasks among multiple employees
+Q53. An Acceptable Use Policy usually prohibits:
+I A. Changing expired passwords
+G B. Using corporate network for illegal downloads
+I C. Encrypting sensitive data
+I D. Reporting incidents
+Q54. A VLAN hard edge in wired networks is blurred in WLANs because:
+G A. Wireless signals extend beyond physical walls
+I B. WLANs use different IP ranges
+I C. Switches do not support VLANs
+I D. Firewalls block SSIDs
+Q55. Captive portal APs typically:
+I A. Require VPN for access
+G B. Display a login page for guests before granting Internet
+I C. Use WEP encryption
+I D. Disable SSID broadcast
+Q56. Thin APs depend on:
+I A. Local configuration
+G B. A centralized wireless controller or switch
+I C. 802.11b only
+I D. Battery power
+Q57. Which option is a countermeasure to prevent MAC spoofing attacks on switches?
+G A. Port security limiting MAC addresses per port
+I B. Using HTTP proxies
+I C. DNS blacklists
+I D. Increasing RF power
+Q58. A distributed botnet of compromised IoT devices is often leveraged to launch:
+I A. SQL injections
+G B. DDoS attacks
+I C. ARP poisoning
+I D. RF jamming only
+Q59. Worms differ from viruses in that worms:
+I A. Require user activation via files
+G B. Self-replicate across networks autonomously
+I C. Hide as legitimate apps
+I D. Encrypt data for ransom
+Q60. A logic bomb inside code remains dormant until:
+G A. A specific trigger or condition is met
+I B. The system boots
+I C. Antivirus scans begin
+I D. The BIOS updates
+Q61. A keylogger primarily aims to:
+I A. Encrypt data on disk
+G B. Capture user keystrokes for credentials
+I C. Overload switch CAM tables
+I D. Jam RF frequencies
+Q62. A rootkit's main capability is to:
+I A. Consume CPU resources
+G B. Hide itself and other malware by manipulating the OS
+I C. Send spam
+I D. Replace SSL certificates
+Q63. Tamper Protection in Windows 10 security helps:
+G A. Prevent changes to Windows security settings by malware
+I B. Disable Wi-Fi scanning
+I C. Block port 80 traffic
+I D. Encrypt BIOS
+Q64. Secure Boot protects against:
+I A. Phishing attacks
+G B. Unauthenticated bootloaders being executed
+I C. SQL injection
+I D. Buffer overflows in browsers
+WRITTEN RESPONSE QUESTIONS
+Q65. Explain the three states of data (at rest, in transit, in use) and provide an example security control
+for each.
+• Data at rest — stored data on disk/database. Control: Full-disk encryption (e.g., BitLocker/AES).
+• Data in transit — data moving across a network. Control: TLS/HTTPS or VPN encryption.
+• Data in use — data actively being processed in RAM. Control: Secure enclaves / memory encryption
+(e.g., Intel SGX).
+Q66. Describe the difference between symmetric and asymmetric encryption, including one advantage
+of each.
+• Symmetric encryption uses a single shared key for both encryption and decryption (e.g., AES).
+Advantage: Fast and efficient for large data volumes.
+• Asymmetric encryption uses a key pair — a public key to encrypt and a private key to decrypt (e.g.,
+RSA). Advantage: Enables secure key exchange and digital signatures without sharing a secret key.
+Q67. Outline the six phases of the incident response lifecycle and provide one key task performed in
+each phase.
+• 1. Preparation — Develop and maintain the IRP, train staff, set up tools.
+• 2. Identification — Detect and confirm that an incident has occurred.
+• 3. Containment — Isolate affected systems to prevent further spread.
+• 4. Eradication — Remove malware, close vulnerabilities, patch systems.
+• 5. Recovery — Restore systems to normal operation and verify integrity.
+• 6. Lessons Learned — Review the incident, document findings, improve defenses.
+Q68. Recommend three best practices to secure a small business Wi-Fi network and explain how each
+mitigates risk.
+• 1. Use WPA3 encryption — Replaces WEP/WPA2 weaknesses; SAE handshake prevents offline
+dictionary attacks.
+• 2. Separate guest and corporate networks (VLANs/SSIDs) — Prevents guests from accessing internal
+resources if their devices are compromised.
+• 3. Change default AP credentials and disable remote management — Eliminates easy attacker
+access via factory-default usernames/passwords.

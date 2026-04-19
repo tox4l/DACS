@@ -1,0 +1,462 @@
+07-Digital Certificates & 
+Cryptographic Protocols
+DACS 2201 / 07-DIGITAL CERTIFICATES & CRYPTOGRAPHIC PROTOCOLS
+1
+Learning Objectives
+•
+Describe how asymmetric algorithms can be used to create 
+digital signatures.
+•
+Define digital certificates and certificate authorities.
+•
+Explain trust models, 
+•
+Explain public key infrastructure and digital certificate 
+management.
+•
+Describe the different cryptographic protocols.
+DACS 2201 / 07-DIGITAL CERTIFICATES & CRYPTOGRAPHIC PROTOCOLS
+2
+Asymmetric Cryptography (Revisited)
+•
+Remember that asymmetric cryptographic 
+algorithms use two keys that come in pairs:
+•
+The public key is available to everyone and 
+freely distributed.
+•
+The private key is known only to its owner.
+•
+If a message is encrypted using one key, it can 
+only be decrypted using the related other key.
+•
+Asymmetric (public) cryptography can be used to 
+prevent unauthorized access to data in transport.
+•
+Mr. Instructor encrypts the message using 
+Alice's public key (available to everyone).
+•
+Only Alice can decrypt the message since she is 
+the only one who has the associated private 
+key.
+DACS 2201 / 07-DIGITAL CERTIFICATES & CRYPTOGRAPHIC PROTOCOLS
+3
+Problem: Verifying Identity
+•
+Using asymmetric cryptography as described in the 
+previous slide guarantees the message was not 
+viewed while being transmitted.
+•
+Since the message can only be decrypted using 
+Alice's private key, and only Alice has that key, 
+no one else can decrypt/view/alter the 
+message.
+•
+However, a problem arises!
+•
+How can Alice know for certain that Mr. 
+Instructor was the sender?
+•
+If her public key is freely distributed, anyone 
+can use that key to encrypt a fake message.
+•
+Including Mr. Student pretending to be an 
+instructor.
+DACS 2201 / 07-DIGITAL CERTIFICATES & CRYPTOGRAPHIC PROTOCOLS
+4
+Digital Signature Algorithms
+•
+Asymmetric cryptography can also be used to verify the identity of the sender by using digital signing.
+•
+First, we need to realize that public/private key pairs work in both directions, this means two things:
+•
+If a message is encrypted using one key, only the other related key can decrypt it.
+•
+If a message can be decrypted using one key, it must have been encrypted using the related other 
+key.
+•
+Let us put it another way:
+•
+If we can decrypt a message with a user's public key, then that user must be the person who 
+encrypted it with their private key.
+•
+Digital Signature Algorithms (DSA) utilize the above fact to verify the sender's identity.
+DACS 2201 / 07-DIGITAL CERTIFICATES & CRYPTOGRAPHIC PROTOCOLS
+5
+Digital Signing (1)
+•
+For Mr. Instructor to digitally sign his message, the following steps can be followed:
+1.
+Mr. Instructor creates the message and uses a hash algorithm to generate a digest on it.
+2.
+Mr. Instructor encrypts the digest with his private key. The encrypted digest is the digital signature.
+3.
+Mr. Instructor sends the message along with the digital signature to Alice.
+4.
+Alice receives and decrypts the digital signature using Mr. Instructor's public key.
+•
+If she cannot decrypt the digital signature, then she knows that the message did not come from 
+Mr. Instructor (because only his public key can decrypt the signature).
+5.
+Alice now has the digest (revealed after decryption) and the original message. She then hashes the 
+message with the same hash algorithm used by Mr. Instructor and compares the result to the digest.
+•
+If they are equal, Alice can be confident that the message is authentic. 
+•
+If the digests are not equal, Alice will know the message is not the same message Mr. Instructor 
+signed (i.e., the message was altered after signing).
+•
+Note : in the above, the transmission contains the message in cleartext (i.e., everyone can read it). To keep it 
+private, Mr. Instructor can also encrypt it using Alice's public key before sending.
+DACS 2201 / 07-DIGITAL CERTIFICATES & CRYPTOGRAPHIC PROTOCOLS
+6
+Digital Signing (2)
+DACS 2201 / 07-DIGITAL CERTIFICATES & CRYPTOGRAPHIC PROTOCOLS
+7
+Question
+•
+Anna receives a message that was digitally signed by Omar. What must Anna's computer do to verify 
+the signature and the integrity of the message?
+•
+It must look for Omar's name in the digital signature.
+•
+It must decrypt the signature using Anna's private key, the result of this must also be compared 
+to the result of hashing the message.
+•
+It must decrypt the signature using Anna's public key, the result of this must also be compared to 
+the result of hashing the message.
+•
+It must decrypt the signature using Omar's public key only.
+•
+It must decrypt the signature using Omar's public key, the result of this must also be compared to 
+the result of hashing the message.
+DACS 2201 / 07-DIGITAL CERTIFICATES & CRYPTOGRAPHIC PROTOCOLS
+8
+Digital Signature (Benefits vs. Weaknesses)
+•
+A digital signature serves as an electronic verification of 
+the sender, it can:
+•
+Verify the sender by confirming the identity of the 
+person from whom the electronic message 
+originated.
+•
+Prevent the sender from disowning the message by 
+claiming the signature was forged (nonrepudiation).
+•
+Prove message integrity by proving that the message 
+is the same one signed.
+•
+However, we still have a problem!
+•
+A digital signature can only prove the owner of the 
+private key, but not the identity of the sender.
+•
+With millions of users communicating, anyone can 
+distribute his public key and claim to be Mr. 
+Instructor.
+DACS 2201 / 07-DIGITAL CERTIFICATES & CRYPTOGRAPHIC PROTOCOLS
+9
+Trusted Third Party
+•
+If Alice doesn't know Mr. Instructor well and has a way to associate him with his public key, she could 
+be fooled.
+•
+What if they both meet in person to exchange Mr. Instructor's public key? Still not enough!
+•
+What if on top of meeting in person, Mr. Instructor presents his university ID card with his public key 
+engraved on it and stamped by the university?
+•
+If Alice trusts the university (the card issuer) and its stamp, problem solved.
+•
+The university is a trusted third party in this case.
+DACS 2201 / 07-DIGITAL CERTIFICATES & CRYPTOGRAPHIC PROTOCOLS
+10
+Digital Certificates
+•
+A digital certificate is a container for a public key. 
+•
+It can be used to identify objects other than users, such as servers and applications.
+•
+Typically, a digital certificate contains information such as:
+•
+The owner’s name or alias.
+•
+The owner’s public key.
+•
+The name of the issuer.
+•
+The serial number of the digital certificate.
+•
+The expiration date of the public key. 
+•
+It can also contain other user-supplied information, such as an email address, postal address, 
+and basic registration information.
+•
+The digital signature of the issuer.
+•
+The above information is then "digitally signed" by a trusted third party.
+DACS 2201 / 07-DIGITAL CERTIFICATES & CRYPTOGRAPHIC PROTOCOLS
+11
+Proving Identity by Digital Certificate
+•
+Mr. Instructor can send his info to a trusted third party and request a digital certificate.
+•
+The third party verifies the identity of Mr. Instructor and issues the certificate:
+•
+Mr. Instructor's public key along with his info are first hashed to produce a digest.
+•
+The digest is then encrypted with the trusted third party's private key (digital signature).
+•
+Instead of sending his public key to Alice, Mr. Instructor sends his digital certificate. 
+•
+Alice uses the public key of the trusted third party to decrypt the signature.
+•
+If the signature cannot be decrypted, the key used to encrypt wasn't the private key of the 
+trusted third party. Hence, it wasn't signed by them.
+•
+Alice then uses the hash algorithm to hash the instructor's info (including his public key).
+•
+If the hash result doesn't match the digest revealed, the information in the certificate is not what 
+the third party signed (could have been tampered with). Hence, cannot be trusted.
+DACS 2201 / 07-DIGITAL CERTIFICATES & CRYPTOGRAPHIC PROTOCOLS
+12
+Certificate Authorities
+•
+A user who wants a digital certificate must generate a pair of keys.
+•
+The user then completes a Certificate Signing Request (CSR) containing his info and public key.
+•
+The CSR is sent to an intermediate Certificate Authority (CA) who processes the CSR and verifies the 
+authenticity of the user.
+•
+Authentication can be completed by phone, email, official documents, in person, etc.
+(Video 11:01, How does HTTPS work? What's a CA? What's a self-signed Certificate?)
+DACS 2201 / 07-DIGITAL CERTIFICATES & CRYPTOGRAPHIC PROTOCOLS
+13
+Trust Models
+•
+A trust model refers to the type of trust relationship that can exist between individuals and entities:
+•
+Direct trust is a type of trust model where one person knows the other person.
+•
+Third-party trust refers to a situation where two individuals trust each other because each trusts 
+a third party.
+•
+The hierarchical trust model assigns a single hierarchy with one master CA called root.
+•
+The distributed trust model has multiple CAs that sign digital certificates.
+•
+Certificate Chaining creates a path between the trusted root CAs (few) and intermediate CAs (many).
+•
+Endpoint of the chain is the user digital certificate (e.g., website certificate).
+•
+Every certificate is signed by the entity that is identified by the next-higher certified entity in the 
+chain. 
+•
+Root certificates are self-signed since there is no higher-level authority above root CAs. 
+•
+This allows the trust of a certificate to be traced back to the highest level of CA.
+DACS 2201 / 07-DIGITAL CERTIFICATES & CRYPTOGRAPHIC PROTOCOLS
+14
+Public Key Infrastructure
+•
+Public Key Infrastructure (PKI) describes the mechanisms for securely creating, storing, exchanging, 
+and destroying keys of digital certificates and asymmetric algorithms.
+•
+Public keys can be stored by embedding them within digital certificates.
+•
+Private keys can be stored on user’s local system.
+•
+Software-based storage may expose keys to attackers.
+•
+Alternatively, keys can be stored in hardware such as smart cards and/or tokens.
+•
+Effective PKI management also includes establishing policies and practice statements to manage 
+digital certificates throughout their life cycle. This involves:
+•
+Creation which occurs after user is positively identified.
+•
+Suspension may occur when employee is on leave of absence.
+•
+Revocation when certificate is no longer valid.
+•
+Expiration when key can no longer be used.
+DACS 2201 / 07-DIGITAL CERTIFICATES & CRYPTOGRAPHIC PROTOCOLS
+15
+Certificate Management
+•
+Certificate Repository (CR) is a publicly accessible centralized 
+directory of digital certificates.
+•
+It can be used to view certificate status.
+•
+A Certificate Revocation List (CRL) is a list of digital certificates 
+that have been revoked. Reasons for revoking could be:
+•
+Certificate is no longer used.
+•
+Details of the certificate have changed, such as user's 
+address.
+•
+Private key has been lost or exposed.
+•
+Many CAs maintain an online CRL that can be queried by 
+entering the certificate’s serial number.
+•
+Operating systems and web browsers on a local computer 
+maintain their list of root, intermediate CAs, and CRLs.
+•
+They also receive updates on the status of certificates.
+DACS 2201 / 07-DIGITAL CERTIFICATES & CRYPTOGRAPHIC PROTOCOLS
+16
+Using Cryptography in Security 
+•
+Cryptography can provide several basic data protections:
+•
+Confidentiality ensures only authorized parties can view the data.
+•
+Integrity ensures information is correct and unaltered (if data cannot be read, it cannot be 
+modified in a meaningful way).
+•
+Authentication ensures sender can be verified (e.g., digital signatures).
+•
+Nonrepudiation (the inability to deny) proves that a user performed an action.
+•
+Obfuscation by making something obscure or unclear/unknown to others. Here, obscurity of the 
+key protects the encrypted data.
+•
+Cryptography can be used to protect data in all states (in transit, in use, and at rest).
+•
+Cryptography can be used to protect data in use and at rest through:
+•
+Software that encrypts files or full HDD such as VeraCrypt, Windows BitLocker, Apple’s FileVault.
+•
+Hardware such as Self-Encrypting Drives (SED) or Hardware Security Modules (HSM).
+DACS 2201 / 07-DIGITAL CERTIFICATES & CRYPTOGRAPHIC PROTOCOLS
+17
+Cryptographic Protocols (1)
+•
+Secure Socket Layer (SSL) is one of the early and most common cryptographic protocols.
+•
+Current version is SSL v3.0.
+•
+Originally designed to create an encrypted data path between a client and a server.
+•
+However, vulnerable to attacks when a user arrives on a secure webpage via a link from a non-
+secure site as the following sequence happens:
+1.
+The user's browser sends an unsecured HTTP request.
+2.
+The server responds via HTTP and redirects the browser (301 or 302 response code) to a 
+secure page instructing it to use the secure protocol HTTPS.
+3.
+The user’s browser then sends a secure HTTPS request, and the secure session begins.
+•
+Attackers can then use SSL stripping to establish an HTTPS connection between themselves 
+and the server while having an unsecured HTTP connection with the user.
+•
+The user's responses are sent to the attacker in plaintext!
+DACS 2201 / 07-DIGITAL CERTIFICATES & CRYPTOGRAPHIC PROTOCOLS
+18
+Cryptographic Protocols (2)
+•
+Transport Layer Security (TLS) is a replacement for SSL.
+•
+Starting with version v1.1, it became significantly more secure than SSL.
+•
+Current version is TLS v1.3.
+•
+Secure Shell (SSH) is an encrypted alternative to the Telnet protocol used to access remote 
+computers.
+•
+It is a Linux/UNIX-based command interface and protocol.
+•
+SSH is a suite of three utilities: 
+•
+slogin (secure login to a remote computer). 
+•
+ssh (execute commands on a remote host). 
+•
+scp (secure copy of files between remote computers).
+•
+Client and server ends of the connection are authenticated using a digital certificate and 
+passwords are encrypted.
+DACS 2201 / 07-DIGITAL CERTIFICATES & CRYPTOGRAPHIC PROTOCOLS
+19
+Cryptographic Protocols (3)
+•
+Hypertext Transfer Protocol Secure (HTTPS) is used to secure communications between a browser 
+and web server.
+•
+The secure version is just "plain" HTTP sent over SSL or TLS and is called Hypertext Transfer 
+Protocol Secure (HTTPS).
+•
+HTTPS uses port 443 instead of the regular port 80 of HTTP.
+•
+Users must enter URLs with https:// instead of http://.
+•
+Browsers display a gray (previously green) padlock in the address bar when used.
+•
+Secure/Multipurpose Internet Mail Extensions (S/MIME) is a protocol for securing email messages.
+•
+MIME is a standard for how an electronic message will be organized.
+•
+S/MIME describes how encryption information, and a digital certificate can be included as part 
+of the message body.
+•
+S/MIME allows users to send encrypted messages that are also digitally signed.
+DACS 2201 / 07-DIGITAL CERTIFICATES & CRYPTOGRAPHIC PROTOCOLS
+20
+Cryptographic Protocols (4)
+•
+Secure Real-time Transport Protocol (SRTP) is a secure extension protecting transmission using the Real-
+time Transport Protocol (RTP).
+•
+RTP is used in Voice over IP (VoIP) communications and SRTP is used to protect them.
+•
+Adds security features such as message authentication and confidentiality for VoIP Communications.
+•
+Internet Protocol Security (IPsec) is a protocol suite for securing Internet Protocol (IP) communications.
+•
+It encrypts and authenticates each IP packet of a session between hosts or networks.
+•
+Unlike TLS which is part of the application, IPsec is in the operating system or the communication 
+hardware.
+•
+It is considered a transparent protocol to:
+•
+Applications (programs do not have to be modified to run under IPsec).
+•
+Users (no need for training).
+•
+Software (no software changes must be made on the local client since it is implemented in a 
+device such as a firewall or router).
+DACS 2201 / 07-DIGITAL CERTIFICATES & CRYPTOGRAPHIC PROTOCOLS
+21
+Cryptographic Protocols (5)
+•
+IPsec provides three areas of protection that correspond to three IPsec protocols:
+•
+Authentication Header (AH) protocol authenticates that the packets received were sent 
+from the source by encrypting the header.
+•
+Encapsulating Security Payload (ESP) protocol encrypts every packet ensuring its 
+confidentiality.
+•
+Internet Security Association and Key Management Protocol/Oakley (ISAKMP/Oakley) 
+generates the shared key and authenticates the user using techniques such as digital 
+certificates.
+•
+IPsec supports two encryption modes:
+•
+Transport mode encrypts only the data portion of each packet and leaves the header 
+unencrypted.
+•
+Tunnel mode encrypts both the header and the data portion.
+DACS 2201 / 07-DIGITAL CERTIFICATES & CRYPTOGRAPHIC PROTOCOLS
+22
+The End
+DACS 2201 / 07-DIGITAL CERTIFICATES & CRYPTOGRAPHIC PROTOCOLS
+23
+End of Slide Set

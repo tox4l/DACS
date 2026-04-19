@@ -1,0 +1,346 @@
+12-Wireless Network 
+Security
+DACS 2201 / 12-WIRELESS NETWORK SECURITY
+1
+Learning Objectives
+•
+Describe the different types of wireless network attacks.
+•
+List the vulnerabilities of WLAN security.
+•
+Explain the solutions for securing a wireless network.
+DACS 2201 / 12-WIRELESS NETWORK SECURITY
+2
+Wireless Local Area Networks
+•
+A wireless local area network (WLAN), also called Wi-Fi, is designed to replace or supplement a wired 
+LAN.
+•
+WLANs provide connectivity to portable devices (e.g., tablets, smartphones, and laptops) that are 
+within the range of transmission of an Access Point (AP).
+•
+The Institute of Electrical and Electronics Engineers (IEEE) released the IEEE 802.11 standard for 
+WLANs first in 1997.
+•
+Since then, the standard has been amended and ratified several times to accommodate for higher 
+speeds and larger sizes of data transfers.
+•
+This resulted in several version including IEEE 802.11b, 802.11a, 802.11g, 802.11n, 802.11ac, 
+and 802.11ax.
+•
+The last version IEEE 802.11ax is also named Wi-Fi 6 and supports speeds of up to 9.6 Gbps and 
+allows using multiple frequencies of the spectrum (2.4 GHz, 5 GHz, and 1-6 GHz).
+DACS 2201 / 12-WIRELESS NETWORK SECURITY
+3
+WLAN Hardware
+•
+Only two additional hardware components are needed to 
+have all the functionality of a WLAN:
+•
+A wireless client network interface card (wireless 
+adapter) is installed on endpoint devices.
+•
+Performs the same functions as a wired NIC but by 
+using an antenna to send and receive signals 
+through airwaves.
+•
+An access point (AP) is a centrally located device that 
+the endpoints can connect to.
+•
+Primarily consists of an antenna and a radio 
+transmitter/receiver to send and receive wireless 
+signals.
+•
+Acts as a bridge between wireless and wired 
+networks because it can connect to a wired network 
+by a cable.
+DACS 2201 / 12-WIRELESS NETWORK SECURITY
+4
+Types of APs (1)
+•
+Small Office Home Office (SOHO) networks use a single device often called wireless router which 
+combines several functionalities including AP,  gateway, switch, DHCP server, and firewall among 
+others.
+•
+Enterprise APs have several types:
+Ø Captive portal APs are often used in public places (e.g., airports, malls, and hotels) where the user is 
+directed to a web page to enter the password and agree to the terms of wireless use.
+Ø Standalone APs are autonomous, or independent, because they are separate from other network 
+devices and even other autonomous APs.
+•
+Fat APs have all what is required to manage wireless authentication, encryption, and other 
+functions, but for large enterprises, managing each one separately becomes a nightmare.
+•
+Thin APs are lightweight as they are centrally configured through the switch they are connected to.
+•
+The centralized configuration improves security since no AP could be skipped/overlooked.
+DACS 2201 / 12-WIRELESS NETWORK SECURITY
+5
+Types of APs (2)
+DACS 2201 / 12-WIRELESS NETWORK SECURITY
+6
+Ø Controller APs can be managed through a dedicated wireless LAN controller (WLC) instead of the 
+switch.
+•
+The WLC can also perform the authentication so that the handoff procedure time is minimal 
+when the user is moving from one AP to another.
+Enterprise Network Hard Edge 
+•
+In an enterprise wired network, there is a well-
+defined boundary that protects data and resources.
+•
+This boundary is known as a hard edge.
+•
+There are two types of hard edges:
+•
+In a wired network, the network hard edge 
+virtually surrounds all the network since there is 
+typically one point through which data must 
+pass.
+•
+The second hard edge is physical and is made 
+up of the walls and buildings that keep 
+attackers away from the network devices.
+DACS 2201 / 12-WIRELESS NETWORK SECURITY
+7
+WLAN Blurred Edges 
+•
+The introduction of WLANs in enterprises has changed hard edges to blurred edges.
+•
+This is because WLANs provide multiple entry points to the networks.
+•
+Attackers may even connect to the wireless signal from outside the buildings.
+DACS 2201 / 12-WIRELESS NETWORK SECURITY
+8
+WLAN Attacks (1)
+•
+Rogue Access Point is an unauthorized AP that allows an attacker to bypass network security 
+configurations.
+•
+Usually set up by an insider (employee), not necessarily with bad intention (e.g., maybe just to get 
+stronger signal).
+•
+However, it's often set up behind a firewall, opening the network to attacks.
+•
+Evil Twin is an AP set up by an attacker.
+•
+Attempts to mimic another authorized AP by providing similar service set identifier (SSID) or what 
+is commonly called the wireless network name.
+•
+Allows the attacker to capture transmissions from users connecting to it instead of the original 
+AP.
+•
+Intercepting Wireless Data Attack
+•
+An attacker can pick up the RF signal from an open or misconfigured AP.
+•
+Using a WLAN to read this data could yield significant information about the wired enterprise 
+network.
+DACS 2201 / 12-WIRELESS NETWORK SECURITY
+9
+WLAN Attacks (2)
+DACS 2201 / 12-WIRELESS NETWORK SECURITY
+10
+WLAN Attacks (3)
+•
+Wireless Denial of Service Attack
+•
+Attackers may use intentional RF interference to flood the RF spectrum causing RF jamming that 
+prevents a device from communicating with the AP.
+•
+Disassociation attack is when the attacker spoofs a trusted client MAC address to craft a fictitious 
+frame that disassociates it from the WLAN.
+•
+The attacker keeps doing this even if the device requests another association, thus, preventing it 
+from access.
+•
+An attacker may also manipulate the value of the duration field which is used to reserve the medium 
+for a device that is using the request to send/clear to send (RTS/CTS) protocol.
+•
+Setting the duration field to a high value prevents other devices from transmitting for that period.
+•
+Wireless Consumer Attacks 
+•
+Most home users fail to properly configure security on their home networks which allows attackers to 
+steal data (through file sharing), read wireless transmissions (e.g., passwords, credit card numbers), 
+inject malware, or download harmful content.
+DACS 2201 / 12-WIRELESS NETWORK SECURITY
+11
+Wireless LAN Vulnerabilities (1)
+•
+The original IEEE 802.11 committee recognized wireless transmissions could be vulnerable.
+•
+They implemented several wireless security protections in the standard while leaving others to the 
+WLAN vendor's discretion.
+•
+However, although well intended, several of these protection protocols were vulnerable and led to 
+multiple attacks.
+•
+Wired Equivalent Privacy (WEP) is an IEEE 802.11 security protocol designed to ensure that only authorized 
+parties can view transmissions.
+•
+WEP encrypts the transmission using a shared secret key known only to the client and the AP.
+•
+The key can only be a 64-bit or 128-bit number, but 24 bits are used as initialization vector (IV). This IV 
+is changed with every message and is sent along with the ciphertext to the receiving device so that it 
+can decrypt the packet.
+•
+The short length of IV makes it easier to break (there is only 16,777,216 possible values).
+•
+In addition, a busy AP transmitting hundreds of packets per second, will eventually start repeating the 
+IV in a short time.
+•
+Persistent attackers can analyze the repeated IVs to detect a pattern allowing them to crack it.
+DACS 2201 / 12-WIRELESS NETWORK SECURITY
+12
+Wireless LAN Vulnerabilities (2)
+•
+Wi-Fi Protected Access (WPA) was introduced to improve the security of WEP without requiring 
+extensive hardware upgrades or replacements.
+•
+WPA provides two modes: Personal mode for SOHO networks, and Enterprise mode for larger 
+networks (e.g., university or government agency networks).
+•
+To authenticate a device, WPA uses a secret value, called pre-shared key (PSK), that must be 
+entered on the AP and each wireless device. 
+•
+Devices that have the secret key are automatically authenticated by the AP. However, most 
+APs use the WLAN passphrase as a PSK which is not considered a secure option.
+DACS 2201 / 12-WIRELESS NETWORK SECURITY
+13
+Wireless LAN Vulnerabilities (3)
+•
+Wi-Fi Protected Setup (WPS) is an optional feature in 
+APs to help users with little knowledge to connect 
+wireless devices easily.
+•
+The user only needs to push the WPS button on 
+the wireless router and on the device to connect 
+them.
+•
+The user may also be asked to enter a PIN 
+number printed on a sticker on the wireless router 
+or displayed in the setup wizard.
+•
+However, a lockout limit for entering the PIN is not 
+mandated. Thus, the attacker can make unlimited 
+number of attempts until they connect their own 
+device.
+DACS 2201 / 12-WIRELESS NETWORK SECURITY
+14
+Wireless LAN Vulnerabilities (4)
+•
+Media Access Control (MAC) address filtering is the most 
+common type of wireless access control.
+•
+It can be used on most APs to block unauthorized 
+access (e.g., block your brother's device).
+•
+However, MAC addresses are initially exchanged in an 
+unencrypted format. This allows an attacker to find a 
+MAC address of an approved device and spoof it.
+•
+In addition, managing a large number of addresses 
+becomes challenging in large enterprise WLANs.
+DACS 2201 / 12-WIRELESS NETWORK SECURITY
+15
+Modern Security Solutions (1)
+•
+Wi-Fi Protected Access 2 (WPA2) and Wi-Fi Protected Access 3 (WPA3) are much more secure and are 
+currently recognized as the modern security solutions in WLANs.
+•
+Wi-Fi Protected Access 2 (WPA2) uses advanced protocols for encryption to provide data integrity and 
+authentication.
+•
+As with WPA, WPA2 provides two modes: Personal and Enterprise.
+•
+Authentication for the WPA2 Enterprise model blocks all traffic until the client is authenticated 
+using credentials stored on an authentication server (e.g., UDST ID and password).
+•
+WPA2 strictly limits access to the authentication server to prevent attackers from reaching it as 
+illustrated in the figure on the next slide.
+•
+To secure the communication between the supplicant, authenticator, and authentication server, a 
+framework known as the Extensible Authentication Protocol (EAP) is used.
+•
+EAP defines the format of the messages and uses four types of packets: 
+•
+request is sent by the authenticator asking for credentials and response is sent by the 
+supplicant.
+•
+success and failure packets are then sent by the server to the supplicant.
+DACS 2201 / 12-WIRELESS NETWORK SECURITY
+16
+Modern Security Solutions (2)
+DACS 2201 / 12-WIRELESS NETWORK SECURITY
+17
+Modern Security Solutions (3)
+•
+Wi-Fi Protected Access 3 (WPA3) is the next generation of Wi-Fi protected access.
+•
+It delivers a suite of features to simplify security configuration for users while enhancing network 
+security protections.
+•
+It includes Simultaneous Authentication of Equals (SAE) which is designed to increase security at 
+the time of the handshake when keys are being exchanged.
+•
+It supports a longer 192-bit encryption.
+•
+When used in open or public Wi-Fi networks, every connection between a client and an 
+AP/wireless router is encrypted with a unique key to mitigate the common MITM attack.
+DACS 2201 / 12-WIRELESS NETWORK SECURITY
+18
+Additional Wireless Security Protections (1) 
+•
+Installation
+•
+When installing a new AP of a WLAN, it's important to consider a location 
+so that:
+•
+Adequate wireless coverage is provided in all areas.
+•
+All users have a reasonable amount of bandwidth.
+•
+A minimum amount of wireless signal should bleed outside the walls 
+of the building.
+•
+Some tools can be used to conduct a site survey of a wireless LAN site. 
+For example, heat maps, Wi-Fi analyzers, and channel overlays.
+•
+An AP located in the middle of the coverage area often provides better 
+coverage and minimizes bleed.
+•
+In addition, the higher the AP, the better since it's harder to be stolen and 
+the signal is less likely to be obstructed by human bodies.
+DACS 2201 / 12-WIRELESS NETWORK SECURITY
+19
+Additional Wireless Security Protections (2) 
+•
+Configuration
+•
+Some APs can be configured to reduce the signal strength so that less signal is reached by 
+outsiders.
+•
+If signal interference is detected, the frequency spectrum settings allow adjusting the frequency 
+band, channel selection, and channel width.
+•
+Wireless home networks should be configured to:
+•
+Change the default settings of the admin password of the wireless router and add a strong 
+passphrase to authenticate new devices joining the network.
+•
+Select the best security solution for encryption and authentication (e.g., WPA2).
+•
+Change the default SSID to something that neither reveals the router's model, nor refers to 
+the network owner*.
+•
+Create a separate guest network to isolate attackers from other devices.
+•
+VPNs are also highly recommended when on public wireless networks so that all traffic is 
+encrypted.
+DACS 2201 / 12-WIRELESS NETWORK SECURITY
+20
+The End
+DACS 2201 / 12-WIRELESS NETWORK SECURITY
+21
+End of Slide Set

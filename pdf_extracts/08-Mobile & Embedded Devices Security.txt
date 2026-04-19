@@ -1,0 +1,390 @@
+08-Mobile & Embedded 
+Devices Security
+DACS 2201 / 08-MOBILE & EMBEDDED DEVICES SECURITY
+1
+Learning Objectives
+•
+List and compare the different types of mobile devices.
+•
+Explain the ways to secure a mobile device.
+•
+Describe embedded and specialized devices and their 
+vulnerabilities.
+•
+Explain the issues surrounding securing specialized devices.
+DACS 2201 / 08-MOBILE & EMBEDDED DEVICES SECURITY
+2
+Types of Mobile Devices (1)
+•
+Portable computers:
+•
+Devices that closely resemble standard desktop 
+computers but smaller in size.
+•
+Can be easily transported since they run on battery 
+power.
+•
+Laptops, Notebooks, and Subnotebooks can perform 
+all the tasks of a desktop.
+•
+Web-based computers such as Chrome Book, contain 
+a limited version of an OS (e.g., Google Chrome OS).
+•
+Come with a web browser, an integrated media 
+player and some other web apps.
+•
+They usually don't run traditional software.
+•
+They store user files on the internet.
+DACS 2201 / 08-MOBILE & EMBEDDED DEVICES SECURITY
+3
+Types of Mobile Devices (2)
+•
+Tablets:
+•
+Portable computing devices that generally lack a built-in 
+keyboard or mouse.
+•
+They instead rely on a touch screen and virtual keyboard.
+•
+Smartphones:
+•
+Modern phones that come with an OS that allows them to 
+run apps and access the Internet.
+•
+Wearables:
+•
+Devices that can be worn by the user instead of carried 
+(e.g., smart watch, fitness tracker, etc.).
+DACS 2201 / 08-MOBILE & EMBEDDED DEVICES SECURITY
+4
+Connectivity Methods
+•
+Most mobile devices often use the following methods of 
+connectivity:
+•
+Cellular Phone Networks:
+•
+Coverage area for a cellular telephony network is divided 
+into cells.
+•
+A Mobile Telecommunications Switching Office (MTSO) 
+controls all the transmitters (towers) in the cellular network.
+•
+Wireless:
+•
+Mobile devices can connect via other wireless local area 
+networks (WLAN) such is Bluetooth or Wi-Fi.
+•
+USB Connections:
+•
+Include standard-size connectors, mini connectors, and 
+micro connectors of type A, B, or C.
+DACS 2201 / 08-MOBILE & EMBEDDED DEVICES SECURITY
+5
+USB Types
+DACS 2201 / 08-MOBILE & EMBEDDED DEVICES SECURITY
+6
+Deployment Models
+•
+Some organizations offer a corporate owned device that is purchased and owned by the enterprise.
+•
+Employees use the phone only for company-related business.
+•
+However, many enterprises adopt one of the following models to let employees use mobile devices 
+with convenience and freedom to choose the device:
+•
+Corporate Owned Personally Enabled (COPE):
+•
+Employees choose from a selection of devices that are owned and paid for by the company.
+•
+The selected devices meet the company's security, reliability, and durability criteria.
+•
+The employee can use the device for business and personal activities.
+•
+Bring Your Own Device (BYOD):
+•
+Employees use their own personal mobile devices for business purposes.
+•
+Enterprises also benefit from COPE and BYOD models since they reduce the support needed by their 
+IT staff and increase employee performance.
+DACS 2201 / 08-MOBILE & EMBEDDED DEVICES SECURITY
+7
+Mobile Device Risks
+•
+Security risks associated with using mobile devices include:
+•
+Mobile device vulnerabilities.
+•
+Connection vulnerabilities.
+•
+Accessing untrusted content.
+DACS 2201 / 08-MOBILE & EMBEDDED DEVICES SECURITY
+8
+Mobile Device Vulnerabilities (1)
+•
+Physical security:
+•
+The greatest asset of a mobile device is its portability.
+•
+However, it is also one of its greatest vulnerabilities because mobile devices are frequently lost or 
+stolen.
+•
+Limited updates:
+•
+Security patches and updates for mobile OSs are distributed through firmware over-the-air (OTA) 
+updates.
+•
+Manufacturers who use Android OS are required to provide updates for two years, but to increase 
+their sales, they are often hesitant to provide updates beyond that.
+DACS 2201 / 08-MOBILE & EMBEDDED DEVICES SECURITY
+9
+Mobile Device Vulnerabilities (2)
+•
+Location tracking:
+•
+Mobile devices with GPS capabilities support geolocation which identifies the location of a device.
+•
+Geolocation increases the risk of targeted physical attacks.
+•
+In addition, geo-tagging adds geographical identification data to media such as photos.
+•
+If the photo is posted on a social network site, it may identify a private location.
+•
+Unauthorized recording:
+•
+By infecting a device with malware, a threat actor can spy on a victim and record conversations or 
+videos.
+DACS 2201 / 08-MOBILE & EMBEDDED DEVICES SECURITY
+10
+Connection Vulnerabilities
+•
+Tethering:
+•
+A mobile device can share an active internet connection with other mobile devices through 
+Bluetooth or Wi-Fi.
+•
+An unsecured mobile device may infect other tethered devices or the corporate network.
+•
+USB connections:
+•
+Connecting a malicious flash drive infected with malware to a mobile device could result in an 
+infection.
+•
+Some USB cables are embedded with a Wi-Fi controller that can receive commands from an 
+attacker.
+•
+Hotspots:
+•
+A hotspot is a location where users can access the Internet with a wireless signal.
+•
+Attackers can use hotspots to eavesdrop on the data transmissions.
+DACS 2201 / 08-MOBILE & EMBEDDED DEVICES SECURITY
+11
+Accessing Untrusted Content
+•
+Sideloading:
+•
+Normally users cannot download and install unapproved apps on their iOS or 
+Android device.
+•
+However, jailbreaking on Apple iOS and rooting on Android devices circumvent this 
+limitation.
+•
+This allows downloads from an unofficial third-party app store (sideloading).
+•
+Malicious Links:
+•
+Messaging and communication apps can be used to distribute links to malicious 
+URLs.
+•
+Quick Response (QR) Code:
+•
+A QR code may contain any string of up to 4,296 characters including URLs.
+•
+An attacker can create an advertisement of a reputable website that includes a 
+QR code containing a malicious URL.
+DACS 2201 / 08-MOBILE & EMBEDDED DEVICES SECURITY
+12
+Question
+•
+Which of the following is needed to allow downloading and installing apps from a third-party provider 
+on Android phones?
+•
+Tethering.
+•
+Sideloading
+•
+Jailbreaking.
+•
+Rooting.
+•
+Offset loading.
+DACS 2201 / 08-MOBILE & EMBEDDED DEVICES SECURITY
+13
+Protecting Mobile Devices (1)
+•
+Use Strong Authentication:
+•
+A screen lock prevents the mobile device from being accessed 
+without authentication.
+•
+Options include using: a passcode, PIN, fingerprint, face recognition, 
+or a pattern of connecting dots.
+•
+Manage Encryption:
+•
+Early versions of both mobile OSs didn't provide native encryption, 
+so a third-party app must be used.
+•
+Later versions encrypt all user data (full disk encryption) by default 
+when the device is locked.
+•
+Segment Storage:
+•
+Users can apply containerization to separate business data from 
+personal data into different "containers".
+DACS 2201 / 08-MOBILE & EMBEDDED DEVICES SECURITY
+14
+Protecting Mobile Devices (2)
+•
+Enable Loss or Theft Services:
+•
+Mobile devices can be configured to show their current location on a map using their GPS.
+•
+If the battery is low, the last known location is indicated.
+•
+Enabling remote lockout locks the device and displays a custom message on the login screen.
+•
+Thief picture apps take a picture of the holder after three incorrect passcode entries and email 
+it to the owner.
+•
+Other apps generate an alarm on the device even if it is on mute.
+•
+If a lost or stolen device cannot be located, a remote wipe can be performed to erase sensitive 
+data stored on the mobile device.
+•
+Mobile Device Management (MDM):
+•
+Tools that allow a device to be managed remotely by an organization such as modifying device 
+settings, quarantine devices (e.g., jailbroken devices), selectively erase corporate data, etc.
+DACS 2201 / 08-MOBILE & EMBEDDED DEVICES SECURITY
+15
+Embedded Systems (1)
+•
+An embedded system is hardware and software that make a 
+computing device which is usually contained within a larger system 
+and performs a specific function.
+•
+Hardware and Software:
+•
+The Raspberry Pi is a low-cost, credit-card-sized computer 
+motherboard with multiple input/output (I/O) ports.
+•
+It can perform almost any task that a standard computer can 
+and can also be used to control a specialized device.
+•
+Industrial Control Systems (ICS)
+•
+ICSs collect, monitor, and process real-time data to directly 
+control devices such as valves, pumps, and motors without 
+human intervention.
+•
+Usually managed by supervisory control and data acquisition 
+(SCADA) systems.
+DACS 2201 / 08-MOBILE & EMBEDDED DEVICES SECURITY
+16
+Embedded Systems (2)
+•
+Specialized Systems:
+•
+Several specialized systems are used in 
+medical systems, airplanes, and vehicles.
+•
+Embedded systems in cars use sonar, 
+radar, and laser emitters to control 
+brakes, steering, and acceleration among 
+many other things.
+•
+Digital smart meters are used to measure 
+consumption of utilities (electricity, water, gas, 
+etc.).
+•
+Other examples of specialized systems include 
+heating, ventilation, and air conditioning 
+(HVAC) environmental systems.
+DACS 2201 / 08-MOBILE & EMBEDDED DEVICES SECURITY
+17
+Embedded Systems (3)
+•
+Internet of Things Devices:
+•
+The Internet of Things (IoT) is simply connecting any device to the Internet for the purpose of 
+sending and receiving data to be acted upon.
+•
+IoT devices include wearable technology as well as every home automation items such as 
+thermostats, coffee makers, keyless entry systems, washing machines, electric toothbrushes, 
+headphones, light bulbs, etc.
+•
+Other IoT devices are used in the medical field to monitor the human body of a patient and even 
+control artificial parts implanted in it.
+DACS 2201 / 08-MOBILE & EMBEDDED DEVICES SECURITY
+18
+Security Issues (1)
+•
+Several constraints make security a challenge for these systems and leave them vulnerable to attacks.
+•
+Power: these devices are optimized to draw very low levels of power and lack the ability to 
+implement strong security measures.
+•
+Computation: due to their size, small devices typically have low processing capabilities.
+•
+Network: to simplify connecting a device to a network, many device designers support network 
+protocols that lack advanced security features.
+•
+Cryptography: encryption and decryption are resource-intensive tasks that these devices cannot 
+handle.
+•
+Inability to patch: most devices cannot be updated to patch security vulnerabilities.
+•
+Weak defaults: default known usernames (such as root, and admin) and simple passwords 
+(123456, pass, and password) are often used to access these devices.
+•
+Cost: developers are primarily concerned with making their product inexpensive, which means 
+leaving out security protections.
+DACS 2201 / 08-MOBILE & EMBEDDED DEVICES SECURITY
+19
+Security Issues (2)
+•
+Many industry-led initiatives have attempted to address security vulnerabilities in IoT and embedded 
+devices.
+•
+The initiatives were scattered and did not represent a comprehensive solution to the problem.
+•
+Governments have begun to propose or enact legislation to require stronger security on these devices.
+•
+Some laws now require that connected devices be equipped with "reasonable security features" 
+such as a preprogrammed password unique to each device manufactured.
+•
+Still, no law gives a clear guidance beyond this example.
+DACS 2201 / 08-MOBILE & EMBEDDED DEVICES SECURITY
+20
+IoT Security Recommendation
+•
+With the absence of legislations and standards to secure IoT devices, the following is a list of 
+recommendations that users of IoT devices can follow to protect against attacks:
+•
+Apply software updates (patches) when available.
+•
+Put all IoT devices on a separate guest network.
+•
+Change the default password.
+•
+Research the product and read users' reviews to investigate the security of the device before 
+purchasing it.
+DACS 2201 / 08-MOBILE & EMBEDDED DEVICES SECURITY
+21
+The End
+DACS 2201 / 08-MOBILE & EMBEDDED DEVICES SECURITY
+22
+End of Slide Set

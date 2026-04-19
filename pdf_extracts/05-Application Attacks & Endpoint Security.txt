@@ -1,0 +1,349 @@
+05-Application Attacks & 
+Endpoint Security
+DACS 2201 / 07-APPLICATION ATTACKS & ENDPOINT SECURITY
+1
+Learning Objectives
+•
+Define application attacks.
+•
+Explain how threat actors exploit software vulnerabilities to 
+perform application attacks.
+•
+List the steps for securing an endpoint.
+DACS 2201 / 07-APPLICATION ATTACKS & ENDPOINT SECURITY
+2
+Application Attacks
+•
+Application attacks look for vulnerabilities in applications or manipulate applications in order to 
+compromise them.
+•
+Threat actors may target applications running on a user's endpoint like a personal computer.
+•
+However, a more common target of application attacks is Internet web servers since they provide 
+many more potential victims than a single computer user.
+•
+A web server is a computer that provides web services through web applications.
+•
+A web application is a software application running on the server.
+•
+A typical web server receives HTTP requests from the client (the browser on the user's device).
+•
+The request is usually processed by a web application running on the server.
+•
+The web application may query a database server directly connected on the server's internal 
+network.
+•
+The results can then be sent back to the client as a response (typically, an HTML file).
+DACS 2201 / 07-APPLICATION ATTACKS & ENDPOINT SECURITY
+3
+Web Server Infrastructure
+DACS 2201 / 07-APPLICATION ATTACKS & ENDPOINT SECURITY
+4
+Web Application Attacks
+DACS 2201 / 07-APPLICATION ATTACKS & ENDPOINT SECURITY
+5
+•
+Web application attacks target vulnerabilities in a web app. The most common web application attacks 
+are:
+•
+Cross-site scripting attack (XSS).
+•
+SQL injection attack (SQL injection).
+•
+Cross-site request forgery attack (CSRF).
+Cross Site Scripting Attack
+•
+Most web applications create dynamic content which is based on input from the user. 
+•
+For example, the user may enter their name as part of a form, then the response displays a 
+welcome message that includes the name entered.
+•
+A website that doesn't validate (sanitize) user's input is vulnerable to Cross Site Scripting (XSS) attack.
+•
+The attacker injects malicious JavaScript code as the user's input.
+•
+When the page is loaded in the user's browser, the malicious code is executed.
+DACS 2201 / 07-APPLICATION ATTACKS & ENDPOINT SECURITY
+6
+SQL Injection Attack
+•
+The Structured Query Language (SQL) is used to view and manipulate data that is stored in a relational 
+database. 
+•
+SQL injection targets SQL servers by introducing malicious SQL commands into them.
+•
+By entering crafted SQL statements as user input, information from the database can be extracted 
+or the existing data can be manipulated.
+(Video 2:38, What Is SQL Injection?)
+DACS 2201 / 07-APPLICATION ATTACKS & ENDPOINT SECURITY
+7
+Cross Site Forgery Attack (1)
+•
+The HTTP protocol is a stateless protocol which means that the server doesn't remember the user and 
+treats every user's request as a new request.
+•
+This introduces a problem when the user is to access restricted resources (e.g., a bank site).
+•
+When the user logs in, authentication is complete, but then clicking on any link creates a new 
+request. Since HTTP is stateless, the server doesn't remember the previous log in and requests 
+authentication again.
+•
+To solve this problem, websites usually use tokens named cookies.
+•
+The server sends a cookie to the browser after the first login. The browser automatically sends this 
+cookie to the server with every subsequent request to remind the server of the user's state.
+•
+Cross Site Request Forgery (CSRF) attack takes advantage of the automatically sent cookie.
+•
+If a user is currently authenticated on a website and is then tricked into loading another webpage 
+of the site, the browser sends the authentication cookie with the new page request. 
+•
+The user is authenticated because of the cookie, but the new request may then perform an 
+undesired function on the attacker's behalf (e.g., transfer funds).
+DACS 2201 / 07-APPLICATION ATTACKS & ENDPOINT SECURITY
+8
+Cross Site Forgery Attack (2)
+DACS 2201 / 07-APPLICATION ATTACKS & ENDPOINT SECURITY
+9
+Question
+DACS 2201 / 07-APPLICATION ATTACKS & ENDPOINT SECURITY
+10
+•
+An attacker is attempting to hack PeopleSoft. He writes a statement that he hopes to give him back the 
+IDs and the passwords of the students in UDST. Which of the following is most likely the attack he is 
+trying to perform?
+•
+Cross-site scripting (XSS).
+•
+SQL injection.
+•
+Cross-site request forgery (CSRF).
+•
+Denial of service (DoS).
+•
+HTTP request manipulation.
+Attacks on Software
+DACS 2201 / 07-APPLICATION ATTACKS & ENDPOINT SECURITY
+11
+•
+Other application attacks are directly focused on vulnerabilities in the software applications. These 
+include:
+•
+Exploiting memory vulnerabilities.
+•
+Improper exception and error handling.
+•
+Attacks using external software components.
+Memory Vulnerabilities
+DACS 2201 / 07-APPLICATION ATTACKS & ENDPOINT SECURITY
+12
+•
+Several attacks target vulnerabilities associated with how a program uses the RAM.
+•
+An application normally dynamically allocates memory, but due to a programming error, it may not free 
+that memory when finished using it. This is called memory leak.
+•
+The attacker may take advantage of the unexpected program behavior due to low memory.
+•
+A buffer overflow attack occurs when a process attempts to store data in RAM beyond the boundaries 
+of a fixed-length storage buffer.
+•
+This extra data overflows into the adjacent memory locations.
+•
+In an integer overflow attack, the attacker changes the value of a variable to something outside the 
+range of the data type that the programmer had intended.
+•
+For example, if the programmer chooses a data type of 8 bits to store integers in a variable, the 
+maximum value that can be stored is 255.
+•
+Storing a larger integer such as 256 causes the value to wrap around so that the variable stores 
+the value 0 instead of 256.
+Improper Exception Handling
+DACS 2201 / 07-APPLICATION ATTACKS & ENDPOINT SECURITY
+13
+•
+Some attacks are the result of poor coding by the developer.
+•
+Developers often use exception handling to make the program recover from an erroneous state.
+•
+For example, a program asks the user for quantity and then multiply the value by the price to find 
+the total.
+•
+The programmer must use exception handling so that the program handles incorrect input in a 
+safe way (e.g., the user enters Five as the quantity instead of the expected numeric value 5).
+•
+An attacker may exploit a program with improper error handling to execute a malicious action.
+•
+Another improper exception handling situation is when a NULL pointer or object reference is 
+dereferenced.
+•
+When an application dereferences a pointer that has a value of NULL, it typically will cause a 
+program to crash or exit.
+External Software Components
+DACS 2201 / 07-APPLICATION ATTACKS & ENDPOINT SECURITY
+14
+•
+An external software component could be:
+•
+An Application Program Interface (API) which allows the developer to access resources or use 
+services provided by another application.
+•
+Attackers may use a vulnerability in the API to access restricted resources or perform 
+malicious actions.
+•
+A Device Driver which is a software used to control and operate an external hardware device that is 
+connected to a computer (e.g., a printer).
+•
+Threat actors may attempt to alter a device driver for use in an attack.
+•
+A Dynamic-Link Library (DLL) which is a repository of both code and data that can be used by more 
+than one program at the same time.
+•
+Attackers may utilize a DLL for inserting code into a running process to cause a program to 
+function in a different way than intended.
+Question
+DACS 2201 / 07-APPLICATION ATTACKS & ENDPOINT SECURITY
+15
+•
+Some programming languages have a feature called garbage collection where the interpreter 
+automatically deletes objects that are no longer in use. However, other languages do not have such a 
+feature and it's the responsibility of the programmer to delete these objects by explicitly writing code to 
+perform this task. Which of the following vulnerabilities is most likely to be found in the app in this 
+case?
+•
+NULL pointer dereferencing.
+•
+Buffer overflow.
+•
+Improper exception handling.
+•
+Memory leak.
+•
+Integer overflow.
+Securing Endpoint Computers
+DACS 2201 / 07-APPLICATION ATTACKS & ENDPOINT SECURITY
+16
+•
+The term endpoint has emerged recently to generalize the previous terms host, client, and server.
+•
+It can be used to refer to any connected device including personal computers, smartphones, tablets, and 
+other wearable devices such as a smart watch or a fitness tracker.
+•
+While all endpoints must be protected from attacks, endpoint desktop and laptop computers must be given 
+special security attention because:
+•
+They remain the workhorse of the technology.
+•
+They contain data stored locally.
+•
+They are often connected to corporate networks and its data.
+•
+They can be used as an entry point to attack other endpoints on the network.
+•
+Securing endpoint computers primarily involves: 
+•
+Confirming that the computer has started securely.
+•
+Protecting the computer from attacks.
+•
+Hardening the computer for even greater protection.
+Confirming Boot Integrity
+DACS 2201 / 07-APPLICATION ATTACKS & ENDPOINT SECURITY
+17
+•
+Early computers used the Basic Input/Output System (BIOS) to perform the booting process.
+•
+Later computers stored the BIOS contents in flash memory so it could be easily updated.
+•
+However, this opened the door for BIOS attack where a threat actor can create malware to infect 
+the BIOS.
+•
+Modern computers use the Unified Extensible Firmware Interface (UEFI).
+•
+UEFI is designed to combat these BIOS vulnerabilities and provide improved boot security.
+•
+To prevent attacks, UEFI uses hardware as the starting point of the boot process. Unlike software, 
+hardware cannot be modified easily. 
+•
+The Secure Boot standard is also combined with UEFI and ensures that a computer boots using only 
+software that is trusted by the computer manufacturer.
+Protecting Endpoints from Attacks (1)
+DACS 2201 / 07-APPLICATION ATTACKS & ENDPOINT SECURITY
+18
+•
+Protection on computer endpoints can be accomplished through installed software such as:
+•
+Antivirus software.
+•
+Antivirus (AV) software can examine a computer for file-based virus infections and monitor 
+computer activity.
+•
+Log files created by AV products can provide beneficial info regarding attacks.
+•
+Many AV products use signature-based monitoring, called static analysis (inspect the code).
+•
+A newer approach to AV is heuristic monitoring, called dynamic analysis (analyze the behaviour).
+•
+Antimalware.
+•
+Antimalware offers wider protection against different types of malware instead of protecting only 
+against file-based viruses.
+•
+Antimalware can also be used to monitor emails for spam and other unwanted content.
+•
+Another component of an antimalware suite is usually antispyware.
+Protecting Endpoints from Attacks (2)
+DACS 2201 / 07-APPLICATION ATTACKS & ENDPOINT SECURITY
+19
+•
+Web Browser Protection.
+•
+Web browsers use HTTPS protocol to encrypt requests that include cookies and other sensitive 
+information.
+•
+The server also sends HTTP Response Headers to the browser that tell the browser how to behave 
+while communicating with the website (e.g., forces browser to communicate over HTTPS rather 
+than HTTP).
+•
+Monitoring and Response Systems.
+•
+Host Intrusion Detection Systems (HIDS) is a software that runs on an endpoint computer and can 
+detect/alert when an attack occurs.
+•
+Host Intrusion Prevention Systems (HIPS) is a software that monitors endpoint activity to 
+immediately block a malicious attack by following specific rules.
+•
+Endpoint Detection and Response (EDR) these tools are more robust than HIDS and HIPS.
+•
+An EDR can aggregate data from multiple endpoint computers to a centralized database.
+•
+An EDR can perform more sophisticated analytics that identify patterns and detect anomalies.
+Hardening Endpoints
+DACS 2201 / 07-APPLICATION ATTACKS & ENDPOINT SECURITY
+20
+•
+Patch Management.
+•
+Patch distribution uses automated patch update service to distribute patches across all devices in 
+the network after the patch has been tested.
+•
+Windows 10 also uses the auto-update feature which forces the important security updates.
+•
+Operating Systems.
+•
+A typical OS security configuration should include the following:
+•
+Disabling unnecessary ports and services.
+•
+Disabling default accounts/passwords.
+•
+Employing least functionality (e.g., a user should not be able to change security settings).
+•
+Windows 10 Tamper Protection security feature prevents Windows security settings from being 
+changed or disabled by a threat actor who modifies the registry.
+•
+A Group Policy setting can also prevent access to registry editing tools.
+The End
+DACS 2201 / 07-APPLICATION ATTACKS & ENDPOINT SECURITY
+21
+End of Slide Set

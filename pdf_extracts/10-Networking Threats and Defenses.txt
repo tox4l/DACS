@@ -1,0 +1,360 @@
+10-Networking Threats and 
+Defenses
+DACS 2201 / 10-NETWORKING THREATS AND DEFENSES
+1
+Learning Objectives
+•
+Describe the OSI networking model.
+•
+Explain the different types of networking-based attacks.
+•
+List the physical security defenses used to deter and delay 
+attackers.
+•
+Explain the limitations of security defenses.
+DACS 2201 / 10-NETWORKING THREATS AND DEFENSES
+2
+Networking Review - The OSI Model
+•
+The Open Systems Interconnection (OSI) model describes how 
+dissimilar computers could be connected on a network.
+•
+The OSI model separates networking steps into a series of seven 
+layers.
+•
+Each layer performs a specific task and passes control to the 
+next layer.
+•
+Protocols are situated in these layers to describe how data can be 
+formatted and moved from one layer to another.
+•
+A protocol often adds its own control information in an area at the 
+beginning of the payload (called a header).
+•
+Transport layer addresses the message using port numbers which 
+reference the sending/receiving application.
+•
+Network layer addresses the message using IP addresses.
+•
+Data link layer addresses the message using MAC addresses.
+•
+Media Access Control (MAC) address is also called physical 
+address.
+DACS 2201 / 10-NETWORKING THREATS AND DEFENSES
+3
+Networking Review - Journey of a Message (1)
+•
+A typical journey of a message starts when it's created by an app (e.g., a browser HTTP request).
+•
+The message is moved down from one layer to another in the sending device where each protocol 
+encapsulates the message (the payload) within a header, and sometimes a trailer. For example:
+•
+In layer 4, a TCP header containing the sender/receiver port numbers is added.
+•
+In layer 3, an IP header containing the sender/receiver IP addresses is added.
+•
+In layer 2, a header and trailer containing the sender/receiver MAC addresses is added.
+•
+Switches are typical layer 2 devices; they decapsulate the message to look at MAC addresses and 
+forward the message to the recipient who has the destination MAC address.
+•
+Routers are typical layer 3 devices; they decapsulate the message to look at IP addresses and 
+forward the message to the recipient who has the destination IP address.
+•
+When the message reaches the destination device, the OS decapsulates the message to look at the 
+port number and forwards the message to the intended application (e.g., the web server app).
+DACS 2201 / 10-NETWORKING THREATS AND DEFENSES
+4
+Journey of a Message (2)
+DACS 2201 / 10-NETWORKING THREATS AND DEFENSES
+5
+Attacks on Networks
+•
+Networks are always targeted by threat actors because exploiting a single network vulnerability can 
+expose hundreds or thousands of devices.
+•
+Attacks targeting a network include:
+•
+Interception attacks
+•
+Layer 2 attacks
+•
+DNS attacks
+•
+Distributed denial of service attacks
+DACS 2201 / 10-NETWORKING THREATS AND DEFENSES
+6
+Interception Attacks (1)
+•
+Man-in-the-Middle (MITM) attack
+•
+In an MITM, a threat actor is positioned in a communication between two parties.
+•
+The goal of an MITM attack is to eavesdrop on the conversation or impersonate one of the 
+parties.
+•
+An MITM attack could be passive (reading data) or active (altering data) and typically has two 
+phases:
+•
+The first phase is intercepting the traffic .
+•
+The second phase is to decrypt the transmissions for the attacker to read data.
+DACS 2201 / 10-NETWORKING THREATS AND DEFENSES
+7
+Interception Attacks (2)
+•
+Session Replay attack
+•
+In general, a replay attack is similar to MITM, but the threat actor makes a copy of the 
+transmission before sending it to the recipient, the copy is then used to replay the transmission.
+•
+For example, the attacker captures logon credentials and uses them later to log in himself.
+•
+In a session replay attack, the attacker captures the session ID to impersonate a user.
+•
+Similar to a cookie, a session ID is a unique number that a web server assigns a specific 
+user for the duration of the user's visit (session).
+•
+Threat actors use several techniques for stealing an active session ID:
+•
+Network attacks (using MITM to hijack communications).
+•
+Endpoint attacks (using Trojans, cross-site scripting, and other malicious JavaScript coding).
+DACS 2201 / 10-NETWORKING THREATS AND DEFENSES
+8
+Interception Attacks (3)
+•
+Man-in-the-Browser (MITB) attack
+•
+A MITB attack usually begins when the attacker installs a Trojan browser extension.
+•
+The extension waits for a specific webpage in which a user enters information such as account 
+number and password for a financial institution.
+•
+When the user clicks Submit, the extension captures all the data from the fields on the form.
+•
+May even modify some of the data (e.g., money transfer destination).
+•
+This attack has advantages to the attacker since:
+•
+The user doesn't recognize the Trojan extension is malicious as it provides a valid function.
+•
+A browser infected by MITB attack might remain dormant for months until triggered when the 
+user visits the targeted site.
+•
+MITB software resides exclusively within the web browser, making it hard to detect by 
+standard antimalware.
+DACS 2201 / 10-NETWORKING THREATS AND DEFENSES
+9
+Layer 2 Attacks (1)
+•
+Address Resolution Protocol (ARP) Poisoning
+•
+ARP is used to map logical IP addresses to physical MAC addresses.
+•
+If a sending computer knows the IP address of the receiver device but doesn't know its MAC address, 
+the sender broadcasts an ARP request asking for the receiver's MAC address.
+•
+The receiver replies with its MAC address which is then stored in an ARP cache for future reference.
+•
+In ARP poisoning, the attacker's computer impersonates the receiver device and sends its own MAC 
+address tricking the sender to send all future messages to his MAC address.
+•
+MAC Cloning
+•
+In this attack, the threat actor discovers a valid MAC address of a device connected to a switch.
+•
+The attacker then spoofs the MAC address on his device and sends a packet to the switch.
+•
+The switch changes its table to associate the MAC address with the switch port to which the attacker's 
+device is connected.
+•
+All packets intended for the victim's device will now be sent to the attacker's device through the newly 
+recorded switch port.
+DACS 2201 / 10-NETWORKING THREATS AND DEFENSES
+10
+Layer 2 Attacks (2)
+•
+MAC Flooding
+•
+In this attack, the attacker overflows the switch with Ethernet frames, each containing a different 
+spoofed MAC address.
+•
+This can quickly consume all the memory used in the switch for the MAC address table.
+•
+Flooded with these messages, the switch enters a fail-open mode and broadcasts frames to all 
+ports, enabling the attacker to sniff traffic.
+DACS 2201 / 10-NETWORKING THREATS AND DEFENSES
+11
+DNS Attacks (1)
+•
+DNS Poisoning
+•
+DNS poisoning modifies the lookup table in the hosts file on a device to point to a different 
+domain.
+•
+The attacker may change entries to include:
+•
+his fraudulent site IP address, OR
+•
+an entry to a malicious DNS server so that the attacker can control all websites the user 
+attempts to visit.
+•
+DNS Hijacking
+•
+DNS hijacking infects an external DNS server with IP addresses that point to malicious sites.
+•
+The attacker attempts to exploit a protocol flaw and convince an authentic DNS server to accept 
+fraudulent DNS entries sent from the attacker's DNS server.
+•
+If the authentic DNS server does not correctly validate DNS responses to ensure they have come 
+from an authoritative source, it stores the fraudulent entries locally and serves them to users.
+•
+The authentic DNS server may also spread these fake entries to other DNS servers.
+DACS 2201 / 10-NETWORKING THREATS AND DEFENSES
+12
+DNS Attacks (2)
+DACS 2201 / 10-NETWORKING THREATS AND DEFENSES
+13
+Distributed Denial of Service Attack
+•
+Distributed Denial of Service Attack (DDoS)
+•
+A denial of service (DoS) attack is a deliberate attempt to prevent authorized users from 
+accessing a system by overwhelming it with bogus requests.
+•
+However, most DoS attacks today are distributed denial of service (DDoS).
+•
+Hundreds or thousands of devices are used to flood the server with requests.
+•
+In some cases, several users could be collaborating to launch the campaign.
+•
+In other cases, the devices participating in a DDoS attack are infected with botnets controlled 
+by threat actors.
+•
+the users are completely unaware that their endpoints are part of a DDoS attack.
+DACS 2201 / 10-NETWORKING THREATS AND DEFENSES
+14
+Physical Security Controls
+•
+Physical security involves preventing a threat actor from 
+physically accessing the devices and the network.
+•
+Physical security is very important because physical access 
+to devices often enables a threat actor to cause more 
+damage than remote access. 
+•
+Physical security controls include:
+•
+External perimeter defenses
+•
+Internal physical security controls
+•
+Computer hardware security
+DACS 2201 / 10-NETWORKING THREATS AND DEFENSES
+15
+External Perimeter Defenses
+•
+Industrial Camouflage
+•
+Some organizations attempt to make the physical presence of their buildings as nondescript as 
+possible.
+•
+Barriers 
+•
+Passive devices to restrict access such as fencing with signage displayed around the restricted area 
+and proper lighting for after dark hours.
+•
+Personnel
+•
+Human security guards who patrol and monitor restricted areas are used as active security defense 
+since they take appropriate action when needed.
+•
+Some guards are responsible for monitoring activity captured by video surveillance using closed 
+circuit television (CCTV), drones equipped with cameras, or robot sentries.
+•
+Sensors
+•
+Thermal cameras, motion sensors or noise detectors can supplement the work of security guards. 
+Other sensors such as temperature and moisture detectors can help detecting fire or water leak.
+DACS 2201 / 10-NETWORKING THREATS AND DEFENSES
+16
+Internal Physical Security Controls (1)
+•
+If unauthorized personnel defeat external perimeter defenses, they 
+should next face internal physical access security.
+•
+Locks 
+•
+Physical locks require a key to open doors or cabinets. 
+•
+Electronic locks use buttons, a keypad, or RFID cards to unlock.
+•
+Smart locks use a smartphone to send a code via wireless 
+Bluetooth to open a door.
+•
+Fingerprint locks have a pad that scans a user's fingerprint.
+•
+Secure Areas
+•
+The data center that houses the on-premises network, servers, 
+and storage equipment is a secure area with restricted access.
+•
+A mantrap is designed as an air gap to separate a nonsecure area 
+from a secured area.
+DACS 2201 / 10-NETWORKING THREATS AND DEFENSES
+17
+Internal Physical Security Controls (2)
+•
+Protected Cable Distribution
+•
+A system of cable conduits used to protect classified 
+information that is being transmitted between two secure 
+areas.
+•
+The conduits must either be sealed (welded) or equipped 
+with specialized optical fibers that trigger an alarm when 
+vibration is detected. 
+•
+Fire Suppression
+•
+Water or handheld fire extinguishers are not recommended 
+in a data center because it can contaminate equipment.
+•
+An alternative is to use dry chemicals (fine dry powder) or 
+clean agent systems that extinguish a fire by reducing heat, 
+removing or isolating oxygen, or inhibiting the chemical 
+reaction.
+DACS 2201 / 10-NETWORKING THREATS AND DEFENSES
+18
+Computer Hardware Security
+•
+A cable lock can be inserted into the security slot of a laptop 
+and rotated to secure it.
+•
+For storage, laptops and other portable devices can be 
+placed in a cabinet or vault.
+•
+Shared multifunction printers can be isolated in secure 
+rooms with access granted only to the employees who use 
+them.
+DACS 2201 / 10-NETWORKING THREATS AND DEFENSES
+19
+Physical Security Limitations
+•
+Locks can delay attackers; the delay could be enough to detect and give time to assess and respond.
+(Video 3:32, How To Open a Lock easy)
+•
+Cameras may deter thieves and are useful to detect an intrusion and may also raise an alarm.
+•
+The camera helps the attacked to assess and respond to an incident and the recording serves as 
+evidence to prosecute the attacker.
+•
+However, most security mechanisms are used to deter and delay only casual attackers, but do not 
+stop determined opponents and do not prevent attacks altogether.
+DACS 2201 / 10-NETWORKING THREATS AND DEFENSES
+20
+The End
+DACS 2201 / 10-NETWORKING THREATS AND DEFENSES
+21
+End of Slide Set

@@ -1,0 +1,368 @@
+13-Incident Response & 
+Security Policies
+DACS 2201 / 13-INCIDENT RESPONSE & SECURITY POLICIES
+1
+Learning Objectives
+•
+List the steps of preparing for a cybersecurity incident.
+•
+Explain incident preparation and incident response.
+•
+Define business continuity.
+•
+Explain what a security policy is.
+•
+List different types of security policies.
+DACS 2201 / 13-INCIDENT RESPONSE & SECURITY POLICIES
+2
+Reasons for Cybersecurity Incidents
+•
+Reasons for most cybersecurity incidents are:
+•
+Weak Account Types:
+•
+Threat actors often look for some user account that has weak security and high privileges to access 
+protected resources or steal data.
+•
+All accounts must be reviewed and deleted or strengthened. In particular:
+•
+Temporary guest accounts or any shared accounts that are shared by more than one user.
+•
+Generic accounts (e.g., HelpDesk_1).
+•
+Service accounts that are given to processes and services running on servers.
+•
+Poor Access Control
+•
+Access control refers to granting or denying approval to use specific resources.
+•
+Physical access control could involve fencing, hardware door locks, and mantraps to limit contact with 
+devices.
+•
+Technical access control consists of technology restrictions that limit users on computers from 
+accessing data.
+DACS 2201 / 13-INCIDENT RESPONSE & SECURITY POLICIES
+3
+Access Control Concepts
+•
+Access control has a set of associated concepts and terminology used to describe its steps/actions.
+•
+Identification is the process of recognizing and distinguishing the user from any other user.
+•
+A user attempting to access a computer system presents identification in the form of username. 
+•
+Authentication is performed by checking the credentials of the user.
+•
+On computer systems, this can be achieved by validating passwords, fingerprints, etc.
+•
+Authorization is granting permission to take action.
+•
+After authentication is complete, a user is either allowed or denied access to resources.
+•
+Access Level is the right given to access specific resources at a certain level.
+•
+Each computer user is granted access level to specific services, devices, applications, and files that is 
+needed to perform the job duties. 
+•
+Accounting is a record that is preserved of who accessed the system, what resources were accessed, and 
+the time of access (e.g., activity logs). 
+•
+Escalating privileges is when a user who is authorized to perform a certain task, gains access to protected 
+resources that are different from the original authorized task.
+DACS 2201 / 13-INCIDENT RESPONSE & SECURITY POLICIES
+4
+Additional Terminology
+•
+The following terms are often used to help understand 
+access control:
+•
+An Object is a specific resource such as a file, a 
+database table, or hardware device (such as a 
+computer or router).
+•
+A Subject is a user or process such as a computer user 
+or a web application.
+•
+An Operation is the action taken by the subject over an 
+object such as deleting a file.
+•
+An Access Control Matrix (ACM) is a security model with 
+a row per subject and a column for each distinct object. 
+•
+An Access Control List or (ACL) is a vertical slice of an 
+ACM. ACLs are found on OSs and relational databases.
+•
+A Capability List or user-oriented permission list is a 
+horizontal row of an ACM.
+DACS 2201 / 13-INCIDENT RESPONSE & SECURITY POLICIES
+5
+Access Control Schemes (1)
+•
+Access control schemes (or models) are standards used to configure 
+the necessary level of control.
+Discretionary Access Control (DAC) scheme is the least restrictive 
+model.
+•
+This scheme is used on major operating systems to determine 
+file access. 
+•
+Every object has an owner who has total control over the owned 
+objects (files are owned by whichever user creates them).
+•
+Owners can give permissions to other subjects over their owned 
+objects.
+•
+DAC has two significant weaknesses: 
+•
+The decision is made by the end user to set the proper level 
+of security.
+•
+A subject's permissions will be inherited by any programs 
+that the subject executes.
+DACS 2201 / 13-INCIDENT RESPONSE & SECURITY POLICIES
+6
+Access Control Schemes (2)
+
+Mandatory Access Control (MAC) is the most restrictive access control model.
+•
+The user has no freedom to set any access level. Instead, a separate data custodian is the one 
+who assigns these access controls.
+•
+In MAC, a hierarchy of levels determines the security classification of every object (e.g., top secret 
+is higher than secret which is higher than confidential).
+•
+Every object is also assigned a label that represents its category.
+•
+MAC grants permissions by matching object labels with subject clearance levels.
+•
+For example, an officer with "Secret" clearance for categories "Nuclear, China" can access 
+"Secret" and "Confidential" documents categorized as either "China" or "Nuclear" but cannot 
+access "Top Secret" documents in these two projects.
+•
+Microsoft Windows uses a MAC implementation called Mandatory Integrity Control (MIC) in which 
+the standard user (low level) is asked to enter the higher-level administrative password before 
+installing a new software.
+DACS 2201 / 13-INCIDENT RESPONSE & SECURITY POLICIES
+7
+Access Control Schemes (3)
+Role-Based Access Control (RBAC) is considered a more real-world access control than the other 
+schemes
+•
+In RBAC, permissions are assigned to particular roles in the organization based on their job 
+duties. Users are then assigned to those roles.
+•
+For example, the roles "SysAdmin" and "SalesRep" can be created and given permissions based 
+on what system admins and sales representatives need to complete their tasks. If a new user 
+"Ahmed" joins the organization as a system admin, he is assigned the role "SysAdmin".
+Rule-Based Access Control (RBAC) systems use a set of rules to deny or grant access.
+•
+For example, a port filtering firewall grants or denies access to a network based on the IP packet 
+port number (e.g., Deny Telnet port 23 and FTP ports 20/21, but grant access to SSH port 22).
+Attribute-Based Access Control (ABAC) uses more flexible policies than Rule-Based.
+•
+In ABAC systems, access policies are based on several attributes such as object attributes, 
+subject attributes, and even environment attributes.
+ 
+(video 3:41, Attribute Based Access Control)
+DACS 2201 / 13-INCIDENT RESPONSE & SECURITY POLICIES
+8
+Incident Preparation (1)
+•
+Organizations nowadays understand that successful attacks are inevitable, and no one is immune.
+•
+Rather than focusing only on how to prevent attacks, plans must also be made for when a cybersecurity 
+incident occurs.
+•
+Incident Response Plan (IRP) is a set of written instructions for reacting to a security incident (e.g., malware 
+infection or server crash due to DoS).
+•
+An incident response process includes six action steps to be taken when an incident occurs:
+•
+Preparation: equipping IT staff, management, and users to handle potential incidents when they arise.
+•
+Identification: determining whether an event is actually a security incident.
+•
+Containment: limiting the damage of the incident by isolating impacted systems to prevent further 
+damage. Network segmentation restricts attackers and helps in system isolation.
+•
+Eradication: finding the cause of the incident and removing systems that may be causing damage.
+•
+Recovery: permitting affected systems to return to normal operation after threat is removed.
+•
+Lessons learned: documenting and analyzing the incident (logs), to improve future responses.
+DACS 2201 / 13-INCIDENT RESPONSE & SECURITY POLICIES
+9
+Incident Preparation (2)
+•
+Business Continuity Plan (BCP) is a document that provides alternative modes of operation for 
+business activities when encountering business interruptions.
+•
+To prepare a BCP, a Business Impact Analysis (BIA) is conducted to identify major business functions 
+and the impact of each function interruption on monetary funding (finance), reputation, safety, etc.
+•
+The goal of a BCP is:
+•
+Identify the most critical and mission-essential function.
+•
+List the steps that must be taken to put it back in operation in case it fails (e.g., using Zoom for 
+online teaching when COVID hit).
+•
+Also, to identify any single point of failure that may disable the entire system should it no longer 
+function and minimize these points.
+•
+Disaster Recovery Plan (DRP) focuses on protecting and restoring information technology functions.
+•
+Contains details on how to restore IT resources following a disruptive event (e.g., earthquake, fire).
+DACS 2201 / 13-INCIDENT RESPONSE & SECURITY POLICIES
+10
+Fault Tolerance and Redundancy Planning (1)
+•
+Fault tolerance refers to a system's ability to deal with malfunctions.
+•
+The solution to fault tolerance is to build in redundancy (i.e., duplicated equipment to improve the 
+availability of a system).
+•
+The goal is to reduce the mean time to recovery (MTTR) which is the average amount of time that it will 
+take a device to recover from a failure*.
+•
+Endpoint redundancy
+•
+The downtime of an endpoint is not as important as server or network. 
+•
+However, most OSs have a feature to restore a computer to an earlier point in the event of a software 
+issue (e.g., a malware infection).
+•
+Server Redundancy
+•
+The loss of one or more servers can have significant business impact.
+•
+Server clustering combines two or more servers to appear as a single server.
+•
+In asymmetric server clustering, a standby server performs no function except to be ready if needed.
+•
+In symmetric server clustering, all servers do useful work and if one fails, remaining servers take on 
+failed server's work.
+DACS 2201 / 13-INCIDENT RESPONSE & SECURITY POLICIES
+11
+Fault Tolerance and Redundancy Planning (2)
+•
+Disks Redundancy
+•
+HDDs are often the first components to fail.
+•
+Redundancy of hard disk drives can be achieved by using Redundant Array of Independent Drives 
+(RAID) or Storage Area Network (SAN) with data mirroring or data backup.
+•
+Networks Redundancy
+•
+A redundant network is a replica that waits in the background during normal operations and 
+launches automatically in the event of a disaster.
+•
+For example, Hardware components such as routers, switches, firewalls are duplicated. In 
+addition, NIC teaming can be used to provide redundancy and faster performance*.
+•
+Power Redundancy
+•
+Critical devices can be fitted with a dual power supply in case one power supply fails.
+•
+In addition, an uninterruptible power supply (UPS) unit along with a backup generator can be 
+used**.
+DACS 2201 / 13-INCIDENT RESPONSE & SECURITY POLICIES
+12
+Fault Tolerance and Redundancy Planning (3)
+•
+Data Redundancy
+•
+Data backup is copying information to a different medium and storing it so that it can be used in 
+the event of a disaster.
+•
+Site Redundancy
+•
+Recovery sites are backup sites that may be necessary if flood, hurricane, or other major disaster 
+could cause damage to buildings or equipment.
+•
+A hot site is a duplicate of the production site that has all needed equipment. Backups are 
+available and the site can be run immediately.
+•
+A cold site provides only office space, but equipment installation is needed to continue operations 
+which may take a relatively long time.
+•
+A warm site has all the equipment installed but no active Internet or telecommunications facilities. 
+Thus, no current data backups are available which may take some time.
+DACS 2201 / 13-INCIDENT RESPONSE & SECURITY POLICIES
+13
+Security Policies (1)
+•
+Security policy is a document that outlines specific requirements or rules that must be met/followed.
+•
+It defines the appropriate behavior for users.
+•
+It identifies what tools and procedures are needed to enforce the rules.
+Account Management Policies
+•
+Account management involves restrictions regarding user accounts.
+•
+An access policy allows a network administrator to create account permissions and restrictions 
+based on a role-based access control (RBAC) scheme.
+Mobile Device Location-Based Policies
+•
+Policies can also enforce what mobile devices can access or perform based on the location of the 
+device.
+•
+This can be enforced by using geolocation or geofencing technologies.
+DACS 2201 / 13-INCIDENT RESPONSE & SECURITY POLICIES
+14
+Security Policies (2)
+Personnel Policies
+•
+Separation of duties principle stipulates more than one person are needed to perform a task.
+•
+This prevents fraud or errors (e.g., signing large payments or launching nuclear missiles).
+•
+The need-to-know principle or the principle of least privilege ensures that authorized users have access 
+only at a given security level. In other words, give people the minimum permissions needed to get the 
+task completed. 
+•
+For example, on Linux systems, users are discouraged from logging in as a root all the time. 
+Instead, users are encouraged to use the sudo command only when performing administrative 
+tasks.
+•
+Job rotation is used to prevent one individual from having too much control to the point that they can 
+manipulate security configurations.
+•
+Mandatory vacation offers the organization the opportunity to perform an audit of the employee's 
+activities while they are away to prevent cover-ups.
+•
+Clean desk ensures that all confidential or sensitive materials are removed from a user's workspace*.
+DACS 2201 / 13-INCIDENT RESPONSE & SECURITY POLICIES
+15
+Security Policies (3)
+•
+Acceptable Use Policy (AUP)
+•
+Defines actions that users can perform while accessing systems and networking equipment.
+•
+Users include employees, vendors, contractors, and visitors.
+•
+Unacceptable use may also be outlined by the AUP.
+•
+For example, students can use university computers to complete assigned work, but cannot 
+download malware or visit prohibited websites.
+•
+Data Policies
+•
+Data classification policy is a written policy that addresses assigning labels to data based on their 
+importance.
+•
+Data retention policy specifies how long data should be retained after it has fulfilled its initial purpose.
+•
+Organizational Policies
+•
+Several policies related to the management and functioning of the organization can also be created 
+such as asset management policy.
+DACS 2201 / 13-INCIDENT RESPONSE & SECURITY POLICIES
+16
+The End
+DACS 2201 / 13-INCIDENT RESPONSE & SECURITY POLICIES
+17
+End of Slide Set
